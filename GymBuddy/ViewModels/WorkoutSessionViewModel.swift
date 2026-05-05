@@ -79,7 +79,11 @@ class WorkoutSessionViewModel: ObservableObject {
 
     func finish() {
         log.durationSeconds = elapsedSeconds
-        UserDataService.shared.save(log: log)
+        let svc = UserDataService.shared
+        svc.save(log: log)
+        if svc.activeProgramEnrollment?.programId == program.id {
+            svc.advanceEnrollment()
+        }
         isFinished = true
         timer?.cancel()
     }

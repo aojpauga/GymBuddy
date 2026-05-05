@@ -371,10 +371,3 @@ struct CardioBlockView: View {
     }
 }
 
-// MARK: - Safe subscript
-
-extension Array {
-    subscript(safe index: Int) -> Element? {
-        indices.contains(index) ? self[index] : nil
-    }
-}
