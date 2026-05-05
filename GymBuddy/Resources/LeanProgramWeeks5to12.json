@@ -1,0 +1,451 @@
+{
+  "programId": "lean_program",
+  "weeks": [
+    {
+      "id": "week_5",
+      "weekNumber": 5,
+      "label": "Week 5 — Block 2 Start",
+      "isDeload": false,
+      "days": [
+        {
+          "id": "w5d1", "dayNumber": 1, "title": "Day 1 — Upper Push",
+          "focus": "Chest, Shoulders, Triceps",
+          "warmupId": "push_specific", "mobilityId": "thoracic",
+          "blocks": [
+            {
+              "id": "w5d1_b1", "type": "single", "label": "Bench Press — Block 2",
+              "exercises": [{
+                "id": "w5d1_b1_e1", "exerciseId": "barbell_bench_press", "exerciseName": "Barbell Bench Press",
+                "onerm": "bench_press",
+                "sets": [
+                  {"id": "s1","setNumber":1,"reps":{"type":"fixed","value":6},"load":{"type":"percentage_1rm","percentage":0.75,"onermKey":"bench_press"},"rest":180},
+                  {"id": "s2","setNumber":2,"reps":{"type":"fixed","value":6},"load":{"type":"percentage_1rm","percentage":0.80,"onermKey":"bench_press"},"rest":180},
+                  {"id": "s3","setNumber":3,"reps":{"type":"fixed","value":4},"load":{"type":"percentage_1rm","percentage":0.85,"onermKey":"bench_press"},"rest":180},
+                  {"id": "s4","setNumber":4,"reps":{"type":"fixed","value":4},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"bench_press"},"rest":240},
+                  {"id": "s5","setNumber":5,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"bench_press"},"rest":120}
+                ]
+              }]
+            },
+            {
+              "id": "w5d1_b2", "type": "superset", "label": "Superset — Cable Fly / Incline DB Press",
+              "exercises": [
+                {"id":"w5d1_b2_e1","exerciseId":"cable_fly","exerciseName":"Cable Fly","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":15}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":15}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":15}}]},
+                {"id":"w5d1_b2_e2","exerciseId":"incline_dumbbell_press","exerciseName":"Incline Dumbbell Press","sets":[{"id":"s1","setNumber":1,"reps":{"type":"range","min":10,"max":12}},{"id":"s2","setNumber":2,"reps":{"type":"range","min":10,"max":12}},{"id":"s3","setNumber":3,"reps":{"type":"range","min":10,"max":12}},{"id":"s4","setNumber":4,"reps":{"type":"range","min":10,"max":12}}]}
+              ]
+            },
+            {
+              "id": "w5d1_b3", "type": "giant_set", "label": "Giant Set — Shoulder & Tricep",
+              "exercises": [
+                {"id":"w5d1_b3_e1","exerciseId":"lateral_raise","exerciseName":"Lateral Raise","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":15}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":15}}]},
+                {"id":"w5d1_b3_e2","exerciseId":"front_raise","exerciseName":"Front Raise","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":12}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":12}}]},
+                {"id":"w5d1_b3_e3","exerciseId":"overhead_tricep_extension","exerciseName":"Overhead Tricep Extension","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":12}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":12}}]}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w5d2", "dayNumber": 2, "title": "Day 2 — Upper Pull",
+          "focus": "Back, Biceps", "warmupId": "pull_specific", "mobilityId": "shoulder",
+          "blocks": [
+            {
+              "id": "w5d2_b1", "type": "single", "label": "Weighted Chin-Up — Block 2",
+              "exercises": [{
+                "id": "w5d2_b1_e1", "exerciseId": "pull_up", "exerciseName": "Weighted Chin-Up",
+                "onerm": "chin_up",
+                "sets": [
+                  {"id":"s1","setNumber":1,"reps":{"type":"fixed","value":6},"load":{"type":"percentage_1rm","percentage":0.75,"onermKey":"chin_up"},"rest":180},
+                  {"id":"s2","setNumber":2,"reps":{"type":"fixed","value":6},"load":{"type":"percentage_1rm","percentage":0.80,"onermKey":"chin_up"},"rest":180},
+                  {"id":"s3","setNumber":3,"reps":{"type":"fixed","value":4},"load":{"type":"percentage_1rm","percentage":0.85,"onermKey":"chin_up"},"rest":180},
+                  {"id":"s4","setNumber":4,"reps":{"type":"fixed","value":4},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"chin_up"},"rest":240},
+                  {"id":"s5","setNumber":5,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"chin_up"},"rest":120}
+                ]
+              }]
+            },
+            {
+              "id": "w5d2_b2", "type": "superset", "label": "Superset — T-Bar Row / Straight-Arm Pulldown",
+              "exercises": [
+                {"id":"w5d2_b2_e1","exerciseId":"t_bar_row","exerciseName":"T-Bar Row","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":10}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":10}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":10}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":10}}]},
+                {"id":"w5d2_b2_e2","exerciseId":"straight_arm_pulldown","exerciseName":"Straight-Arm Pulldown","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":15}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":15}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":15}}]}
+              ]
+            },
+            {
+              "id": "w5d2_b3", "type": "drop_set", "label": "Drop Set — Barbell Curl",
+              "exercises": [{"id":"w5d2_b3_e1","exerciseId":"barbell_curl","exerciseName":"Barbell Curl","sets":[{"id":"s1","setNumber":1,"reps":{"type":"amrap"},"load":{"type":"rpe","rpe":9.0}},{"id":"s2","setNumber":2,"reps":{"type":"amrap"},"load":{"type":"note","note":"Drop 20%"},"rest":10},{"id":"s3","setNumber":3,"reps":{"type":"amrap"},"load":{"type":"note","note":"Drop 20%"},"rest":10}]}]
+            }
+          ]
+        },
+        {
+          "id": "w5d3", "dayNumber": 3, "title": "Day 3 — Lower / Squat",
+          "focus": "Quads, Glutes", "warmupId": "leg_squat", "mobilityId": "ankle",
+          "blocks": [
+            {
+              "id": "w5d3_b1", "type": "single", "label": "Back Squat — Block 2",
+              "exercises": [{
+                "id": "w5d3_b1_e1", "exerciseId": "barbell_back_squat", "exerciseName": "Back Squat",
+                "onerm": "back_squat",
+                "sets": [
+                  {"id":"s1","setNumber":1,"reps":{"type":"fixed","value":6},"load":{"type":"percentage_1rm","percentage":0.75,"onermKey":"back_squat"},"rest":180},
+                  {"id":"s2","setNumber":2,"reps":{"type":"fixed","value":6},"load":{"type":"percentage_1rm","percentage":0.80,"onermKey":"back_squat"},"rest":180},
+                  {"id":"s3","setNumber":3,"reps":{"type":"fixed","value":4},"load":{"type":"percentage_1rm","percentage":0.85,"onermKey":"back_squat"},"rest":180},
+                  {"id":"s4","setNumber":4,"reps":{"type":"fixed","value":4},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"back_squat"},"rest":240},
+                  {"id":"s5","setNumber":5,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"back_squat"},"rest":120}
+                ]
+              }]
+            },
+            {
+              "id": "w5d3_b2", "type": "superset", "label": "Superset — Hack Squat / Bulgarian Split Squat",
+              "exercises": [
+                {"id":"w5d3_b2_e1","exerciseId":"hack_squat","exerciseName":"Hack Squat","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":10}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":10}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":10}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":10}}]},
+                {"id":"w5d3_b2_e2","exerciseId":"bulgarian_split_squat","exerciseName":"Bulgarian Split Squat","perSide":true,"sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":10}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":10}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":10}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":10}}]}
+              ]
+            },
+            {
+              "id": "w5d3_b3", "type": "circuit", "label": "Core Circuit",
+              "exercises": [
+                {"id":"w5d3_b3_e1","exerciseId":"cable_crunch","exerciseName":"Cable Crunch","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}}]},
+                {"id":"w5d3_b3_e2","exerciseId":"hanging_leg_raise","exerciseName":"Hanging Leg Raise","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}}]},
+                {"id":"w5d3_b3_e3","exerciseId":"ab_wheel_rollout","exerciseName":"Ab Wheel Rollout","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":10}}]}
+              ],
+              "notes": "4 rounds. 60s rest between rounds."
+            }
+          ]
+        },
+        {
+          "id": "w5d4", "dayNumber": 4, "title": "Day 4 — Lower / Hinge",
+          "focus": "Hamstrings, Glutes", "warmupId": "leg_hinge", "mobilityId": "hip_flexor",
+          "blocks": [
+            {
+              "id": "w5d4_b1", "type": "single", "label": "Deadlift — Block 2",
+              "exercises": [{
+                "id": "w5d4_b1_e1", "exerciseId": "deadlift", "exerciseName": "Deadlift",
+                "onerm": "deadlift",
+                "sets": [
+                  {"id":"s1","setNumber":1,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.77,"onermKey":"deadlift"},"rest":180},
+                  {"id":"s2","setNumber":2,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"deadlift"},"rest":180},
+                  {"id":"s3","setNumber":3,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"deadlift"},"rest":240},
+                  {"id":"s4","setNumber":4,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"deadlift"},"rest":120}
+                ]
+              }]
+            },
+            {
+              "id": "w5d4_b2", "type": "superset", "label": "Superset — RDL / Lying Leg Curl",
+              "exercises": [
+                {"id":"w5d4_b2_e1","exerciseId":"romanian_deadlift","exerciseName":"Romanian Deadlift","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":10}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":10}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":10}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":10}}]},
+                {"id":"w5d4_b2_e2","exerciseId":"lying_leg_curl","exerciseName":"Lying Leg Curl","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":12}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":12}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":12}}]}
+              ]
+            },
+            {
+              "id": "w5d4_b3", "type": "superset", "label": "Calves",
+              "exercises": [
+                {"id":"w5d4_b3_e1","exerciseId":"standing_calf_raise","exerciseName":"Standing Calf Raise","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":20}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":20}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":20}}]},
+                {"id":"w5d4_b3_e2","exerciseId":"seated_calf_raise","exerciseName":"Seated Calf Raise","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":20}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":20}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":20}}]}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w5d5", "dayNumber": 5, "title": "Day 5 — Upper Push",
+          "focus": "Shoulders, Upper Chest", "warmupId": "push_specific", "mobilityId": "shoulder",
+          "blocks": [
+            {
+              "id": "w5d5_b1", "type": "single", "label": "Incline Bench — Block 2",
+              "exercises": [{
+                "id": "w5d5_b1_e1", "exerciseId": "incline_barbell_bench_press", "exerciseName": "Incline Barbell Bench Press",
+                "onerm": "incline_bench",
+                "sets": [
+                  {"id":"s1","setNumber":1,"reps":{"type":"fixed","value":6},"load":{"type":"percentage_1rm","percentage":0.75,"onermKey":"incline_bench"},"rest":180},
+                  {"id":"s2","setNumber":2,"reps":{"type":"fixed","value":6},"load":{"type":"percentage_1rm","percentage":0.80,"onermKey":"incline_bench"},"rest":180},
+                  {"id":"s3","setNumber":3,"reps":{"type":"fixed","value":4},"load":{"type":"percentage_1rm","percentage":0.85,"onermKey":"incline_bench"},"rest":180},
+                  {"id":"s4","setNumber":4,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.80,"onermKey":"incline_bench"},"rest":120}
+                ]
+              }]
+            },
+            {
+              "id": "w5d5_b2", "type": "single", "label": "Overhead Press — Block 2",
+              "exercises": [{
+                "id": "w5d5_b2_e1", "exerciseId": "overhead_press", "exerciseName": "Overhead Press",
+                "onerm": "overhead_press",
+                "sets": [
+                  {"id":"s1","setNumber":1,"reps":{"type":"fixed","value":6},"load":{"type":"percentage_1rm","percentage":0.72,"onermKey":"overhead_press"},"rest":150},
+                  {"id":"s2","setNumber":2,"reps":{"type":"fixed","value":6},"load":{"type":"percentage_1rm","percentage":0.77,"onermKey":"overhead_press"},"rest":150},
+                  {"id":"s3","setNumber":3,"reps":{"type":"fixed","value":4},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"overhead_press"},"rest":150},
+                  {"id":"s4","setNumber":4,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.77,"onermKey":"overhead_press"},"rest":120}
+                ]
+              }]
+            },
+            {
+              "id": "w5d5_b3", "type": "giant_set", "label": "Shoulder Pump",
+              "exercises": [
+                {"id":"w5d5_b3_e1","exerciseId":"arnold_press","exerciseName":"Arnold Press","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":12}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":12}}]},
+                {"id":"w5d5_b3_e2","exerciseId":"lateral_raise","exerciseName":"Lateral Raise","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":20}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":20}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":20}}]},
+                {"id":"w5d5_b3_e3","exerciseId":"skull_crushers","exerciseName":"Skull Crushers","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":12}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":12}}]}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w5d6", "dayNumber": 6, "title": "Day 6 — Cardio & Core",
+          "focus": "Conditioning", "warmupId": "upper_general",
+          "blocks": [
+            {"id":"w5d6_b1","type":"cardio","label":"HIIT","cardio":{"modality":"HIIT","durationMinutes":25,"intervals":[{"id":"i1","workSeconds":40,"restSeconds":20,"rounds":12}],"notes":"Bike or rower. Max effort on work intervals."}},
+            {
+              "id": "w5d6_b2", "type": "circuit", "label": "Core Circuit",
+              "exercises": [
+                {"id":"w5d6_b2_e1","exerciseId":"cable_crunch","exerciseName":"Cable Crunch","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}}]},
+                {"id":"w5d6_b2_e2","exerciseId":"hanging_leg_raise","exerciseName":"Hanging Leg Raise","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}}]},
+                {"id":"w5d6_b2_e3","exerciseId":"decline_crunch","exerciseName":"Decline Crunch","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}}]},
+                {"id":"w5d6_b2_e4","exerciseId":"plank","exerciseName":"Plank","sets":[{"id":"s1","setNumber":1,"reps":{"type":"time","value":60}}]}
+              ],
+              "notes": "4 rounds. 60s rest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "week_6",
+      "weekNumber": 6,
+      "label": "Week 6 — Intensification B",
+      "isDeload": false,
+      "days": [
+        {
+          "id": "w6d1", "dayNumber": 1, "title": "Day 1 — Upper Push",
+          "focus": "Chest, Shoulders, Triceps", "warmupId": "push_specific", "mobilityId": "thoracic",
+          "blocks": [
+            {
+              "id": "w6d1_b1", "type": "single", "label": "Bench Press — Week 6",
+              "exercises": [{
+                "id": "w6d1_b1_e1", "exerciseId": "barbell_bench_press", "exerciseName": "Barbell Bench Press",
+                "onerm": "bench_press",
+                "sets": [
+                  {"id":"s1","setNumber":1,"reps":{"type":"fixed","value":4},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"bench_press"},"rest":180},
+                  {"id":"s2","setNumber":2,"reps":{"type":"fixed","value":4},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"bench_press"},"rest":180},
+                  {"id":"s3","setNumber":3,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.90,"onermKey":"bench_press"},"rest":240},
+                  {"id":"s4","setNumber":4,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.92,"onermKey":"bench_press"},"rest":240},
+                  {"id":"s5","setNumber":5,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"bench_press"},"rest":120}
+                ]
+              }]
+            },
+            {
+              "id": "w6d1_b2", "type": "superset", "label": "Superset — DB Fly / Cable Fly",
+              "exercises": [
+                {"id":"w6d1_b2_e1","exerciseId":"dumbbell_fly","exerciseName":"Dumbbell Fly","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":12}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":12}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":12}}]},
+                {"id":"w6d1_b2_e2","exerciseId":"cable_fly","exerciseName":"Cable Fly","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":15}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":15}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":15}}]}
+              ]
+            },
+            {
+              "id": "w6d1_b3", "type": "drop_set", "label": "Drop Set — Close-Grip Bench",
+              "exercises": [{"id":"w6d1_b3_e1","exerciseId":"close_grip_bench_press","exerciseName":"Close-Grip Bench Press","sets":[{"id":"s1","setNumber":1,"reps":{"type":"amrap"},"load":{"type":"rpe","rpe":9.0}},{"id":"s2","setNumber":2,"reps":{"type":"amrap"},"load":{"type":"note","note":"Drop 20%"},"rest":10},{"id":"s3","setNumber":3,"reps":{"type":"amrap"},"load":{"type":"note","note":"Drop 20%"},"rest":10}]}]
+            }
+          ]
+        },
+        {
+          "id": "w6d2", "dayNumber": 2, "title": "Day 2 — Upper Pull",
+          "focus": "Back, Biceps", "warmupId": "pull_specific", "mobilityId": "shoulder",
+          "blocks": [
+            {
+              "id": "w6d2_b1", "type": "single", "label": "Weighted Chin-Up — Week 6",
+              "exercises": [{
+                "id": "w6d2_b1_e1", "exerciseId": "pull_up", "exerciseName": "Weighted Chin-Up",
+                "onerm": "chin_up",
+                "sets": [
+                  {"id":"s1","setNumber":1,"reps":{"type":"fixed","value":4},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"chin_up"},"rest":180},
+                  {"id":"s2","setNumber":2,"reps":{"type":"fixed","value":4},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"chin_up"},"rest":180},
+                  {"id":"s3","setNumber":3,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.90,"onermKey":"chin_up"},"rest":240},
+                  {"id":"s4","setNumber":4,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"chin_up"},"rest":120}
+                ]
+              }]
+            },
+            {
+              "id": "w6d2_b2", "type": "giant_set", "label": "Giant Set — Back Volume",
+              "exercises": [
+                {"id":"w6d2_b2_e1","exerciseId":"barbell_row","exerciseName":"Barbell Row","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":10}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":10}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":10}}]},
+                {"id":"w6d2_b2_e2","exerciseId":"lat_pulldown","exerciseName":"Lat Pulldown","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":12}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":12}}]},
+                {"id":"w6d2_b2_e3","exerciseId":"face_pull","exerciseName":"Face Pull","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":20}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":20}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":20}}]}
+              ]
+            },
+            {
+              "id": "w6d2_b3", "type": "fascialPump", "label": "Bicep Pump",
+              "exercises": [{"id":"w6d2_b3_e1","exerciseId":"cable_curl","exerciseName":"Cable Curl","sets":[{"id":"s1","setNumber":1,"reps":{"type":"amrap"},"rest":30},{"id":"s2","setNumber":2,"reps":{"type":"amrap"},"rest":30},{"id":"s3","setNumber":3,"reps":{"type":"amrap"},"rest":30},{"id":"s4","setNumber":4,"reps":{"type":"amrap"},"rest":30}]}]
+            }
+          ]
+        },
+        {
+          "id": "w6d3", "dayNumber": 3, "title": "Day 3 — Lower / Squat",
+          "focus": "Quads, Glutes", "warmupId": "leg_squat", "mobilityId": "ankle",
+          "blocks": [
+            {
+              "id": "w6d3_b1", "type": "single", "label": "Front Squat — Week 6",
+              "exercises": [{
+                "id": "w6d3_b1_e1", "exerciseId": "barbell_back_squat", "exerciseName": "Front Squat",
+                "onerm": "front_squat",
+                "sets": [
+                  {"id":"s1","setNumber":1,"reps":{"type":"fixed","value":4},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"front_squat"},"rest":180},
+                  {"id":"s2","setNumber":2,"reps":{"type":"fixed","value":4},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"front_squat"},"rest":180},
+                  {"id":"s3","setNumber":3,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.90,"onermKey":"front_squat"},"rest":240},
+                  {"id":"s4","setNumber":4,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.85,"onermKey":"front_squat"},"rest":120}
+                ]
+              }]
+            },
+            {
+              "id": "w6d3_b2", "type": "superset", "label": "Superset — Goblet Squat / Leg Extension",
+              "exercises": [
+                {"id":"w6d3_b2_e1","exerciseId":"goblet_squat","exerciseName":"Goblet Squat","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":15}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":15}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":15}}]},
+                {"id":"w6d3_b2_e2","exerciseId":"leg_extension","exerciseName":"Leg Extension","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":15}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":15}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":15}}]}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w6d4", "dayNumber": 4, "title": "Day 4 — Lower / Hinge",
+          "focus": "Hamstrings, Glutes", "warmupId": "leg_hinge", "mobilityId": "hip_flexor",
+          "blocks": [
+            {
+              "id": "w6d4_b1", "type": "single", "label": "Deadlift — Week 6",
+              "exercises": [{
+                "id": "w6d4_b1_e1", "exerciseId": "deadlift", "exerciseName": "Deadlift",
+                "onerm": "deadlift",
+                "sets": [
+                  {"id":"s1","setNumber":1,"reps":{"type":"fixed","value":4},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"deadlift"},"rest":180},
+                  {"id":"s2","setNumber":2,"reps":{"type":"fixed","value":4},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"deadlift"},"rest":180},
+                  {"id":"s3","setNumber":3,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.90,"onermKey":"deadlift"},"rest":240},
+                  {"id":"s4","setNumber":4,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"deadlift"},"rest":120}
+                ]
+              }]
+            },
+            {
+              "id": "w6d4_b2", "type": "superset", "label": "Superset — Nordic Curl / Hip Thrust",
+              "exercises": [
+                {"id":"w6d4_b2_e1","exerciseId":"nordic_curl","exerciseName":"Nordic Curl","sets":[{"id":"s1","setNumber":1,"reps":{"type":"amrap"}},{"id":"s2","setNumber":2,"reps":{"type":"amrap"}},{"id":"s3","setNumber":3,"reps":{"type":"amrap"}}]},
+                {"id":"w6d4_b2_e2","exerciseId":"hip_thrust","exerciseName":"Hip Thrust","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":12}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":12}}]}
+              ]
+            },
+            {"id":"w6d4_b3","type":"cardio","label":"LISS","cardio":{"modality":"LISS","durationMinutes":30,"notes":"65% max HR."}}
+          ]
+        },
+        {
+          "id": "w6d5", "dayNumber": 5, "title": "Day 5 — Upper Push",
+          "focus": "Shoulders, Triceps", "warmupId": "push_specific", "mobilityId": "thoracic",
+          "blocks": [
+            {
+              "id": "w6d5_b1", "type": "single", "label": "OHP — Week 6",
+              "exercises": [{
+                "id": "w6d5_b1_e1", "exerciseId": "overhead_press", "exerciseName": "Overhead Press",
+                "onerm": "overhead_press",
+                "sets": [
+                  {"id":"s1","setNumber":1,"reps":{"type":"fixed","value":4},"load":{"type":"percentage_1rm","percentage":0.80,"onermKey":"overhead_press"},"rest":180},
+                  {"id":"s2","setNumber":2,"reps":{"type":"fixed","value":4},"load":{"type":"percentage_1rm","percentage":0.85,"onermKey":"overhead_press"},"rest":180},
+                  {"id":"s3","setNumber":3,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.90,"onermKey":"overhead_press"},"rest":240}
+                ]
+              }]
+            },
+            {
+              "id": "w6d5_b2", "type": "giant_set", "label": "Shoulder Giant Set",
+              "exercises": [
+                {"id":"w6d5_b2_e1","exerciseId":"dumbbell_shoulder_press","exerciseName":"Dumbbell Shoulder Press","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":10}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":10}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":10}}]},
+                {"id":"w6d5_b2_e2","exerciseId":"lateral_raise","exerciseName":"Lateral Raise","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":20}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":20}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":20}}]},
+                {"id":"w6d5_b2_e3","exerciseId":"tricep_pushdown","exerciseName":"Tricep Pushdown","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":15}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":15}}]}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w6d6", "dayNumber": 6, "title": "Day 6 — Cardio & Core",
+          "focus": "Conditioning", "warmupId": "upper_general",
+          "blocks": [
+            {"id":"w6d6_b1","type":"cardio","label":"LISS","cardio":{"modality":"LISS","durationMinutes":40,"notes":"Steady state. Incline walk or bike."}},
+            {
+              "id":"w6d6_b2","type":"circuit","label":"Core Circuit",
+              "exercises":[
+                {"id":"w6d6_b2_e1","exerciseId":"ab_wheel_rollout","exerciseName":"Ab Wheel Rollout","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}}]},
+                {"id":"w6d6_b2_e2","exerciseId":"hanging_leg_raise","exerciseName":"Hanging Leg Raise","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}}]},
+                {"id":"w6d6_b2_e3","exerciseId":"plank","exerciseName":"Plank","sets":[{"id":"s1","setNumber":1,"reps":{"type":"time","value":60}}]}
+              ],
+              "notes":"4 rounds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "week_7",
+      "weekNumber": 7,
+      "label": "Week 7 — Peak B",
+      "isDeload": false,
+      "days": [
+        {"id":"w7d1","dayNumber":1,"title":"Day 1 — Upper Push","focus":"Chest, Shoulders, Triceps","warmupId":"push_specific","mobilityId":"thoracic","blocks":[{"id":"w7d1_b1","type":"single","label":"Bench Press — Peak B","exercises":[{"id":"w7d1_b1_e1","exerciseId":"barbell_bench_press","exerciseName":"Barbell Bench Press","onerm":"bench_press","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.85,"onermKey":"bench_press"},"rest":180},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.90,"onermKey":"bench_press"},"rest":240},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":2},"load":{"type":"percentage_1rm","percentage":0.93,"onermKey":"bench_press"},"rest":300},{"id":"s4","setNumber":4,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"bench_press"},"rest":180},{"id":"s5","setNumber":5,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"bench_press"},"rest":120}]}]},{"id":"w7d1_b2","type":"superset","label":"Superset — Incline DB / Dumbbell Fly","exercises":[{"id":"w7d1_b2_e1","exerciseId":"incline_dumbbell_press","exerciseName":"Incline Dumbbell Press","sets":[{"id":"s1","setNumber":1,"reps":{"type":"range","min":10,"max":12}},{"id":"s2","setNumber":2,"reps":{"type":"range","min":10,"max":12}},{"id":"s3","setNumber":3,"reps":{"type":"range","min":10,"max":12}},{"id":"s4","setNumber":4,"reps":{"type":"range","min":10,"max":12}}]},{"id":"w7d1_b2_e2","exerciseId":"dumbbell_fly","exerciseName":"Dumbbell Fly","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":12}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":12}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":12}}]}]},{"id":"w7d1_b3","type":"giant_set","label":"Tricep Giant Set","exercises":[{"id":"w7d1_b3_e1","exerciseId":"close_grip_bench_press","exerciseName":"Close-Grip Bench Press","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":10}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":10}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":10}}]},{"id":"w7d1_b3_e2","exerciseId":"skull_crushers","exerciseName":"Skull Crushers","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":12}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":12}}]},{"id":"w7d1_b3_e3","exerciseId":"overhead_tricep_extension","exerciseName":"Overhead Tricep Extension","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":15}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":15}}]}]}]},
+        {"id":"w7d2","dayNumber":2,"title":"Day 2 — Upper Pull","focus":"Back, Biceps","warmupId":"pull_specific","mobilityId":"shoulder","blocks":[{"id":"w7d2_b1","type":"single","label":"Weighted Chin-Up — Peak B","exercises":[{"id":"w7d2_b1_e1","exerciseId":"pull_up","exerciseName":"Weighted Chin-Up","onerm":"chin_up","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.85,"onermKey":"chin_up"},"rest":180},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.90,"onermKey":"chin_up"},"rest":240},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":2},"load":{"type":"percentage_1rm","percentage":0.93,"onermKey":"chin_up"},"rest":300},{"id":"s4","setNumber":4,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"chin_up"},"rest":120}]}]},{"id":"w7d2_b2","type":"superset","label":"Superset — Dumbbell Row / Seated Cable Row","exercises":[{"id":"w7d2_b2_e1","exerciseId":"dumbbell_row","exerciseName":"Dumbbell Row","perSide":true,"sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":10}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":10}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":10}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":10}}]},{"id":"w7d2_b2_e2","exerciseId":"seated_cable_row","exerciseName":"Seated Cable Row","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":12}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":12}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":12}}]}]},{"id":"w7d2_b3","type":"drop_set","label":"Drop Set — Incline Curl","exercises":[{"id":"w7d2_b3_e1","exerciseId":"incline_dumbbell_curl","exerciseName":"Incline Dumbbell Curl","sets":[{"id":"s1","setNumber":1,"reps":{"type":"amrap"},"load":{"type":"rpe","rpe":9.0}},{"id":"s2","setNumber":2,"reps":{"type":"amrap"},"load":{"type":"note","note":"Drop 20%"},"rest":10},{"id":"s3","setNumber":3,"reps":{"type":"amrap"},"load":{"type":"note","note":"Drop 20%"},"rest":10}]}]}]},
+        {"id":"w7d3","dayNumber":3,"title":"Day 3 — Lower / Squat","focus":"Quads, Glutes","warmupId":"leg_squat","mobilityId":"ankle","blocks":[{"id":"w7d3_b1","type":"single","label":"Back Squat — Peak B","exercises":[{"id":"w7d3_b1_e1","exerciseId":"barbell_back_squat","exerciseName":"Back Squat","onerm":"back_squat","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.85,"onermKey":"back_squat"},"rest":180},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.90,"onermKey":"back_squat"},"rest":240},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":2},"load":{"type":"percentage_1rm","percentage":0.93,"onermKey":"back_squat"},"rest":300},{"id":"s4","setNumber":4,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"back_squat"},"rest":180}]}]},{"id":"w7d3_b2","type":"superset","label":"Superset — Bulgarian Split Squat / Leg Press","exercises":[{"id":"w7d3_b2_e1","exerciseId":"bulgarian_split_squat","exerciseName":"Bulgarian Split Squat","perSide":true,"sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":10}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":10}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":10}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":10}}]},{"id":"w7d3_b2_e2","exerciseId":"leg_press","exerciseName":"Leg Press","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":12}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":12}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":12}}]}]},{"id":"w7d3_b3","type":"circuit","label":"Core Circuit","exercises":[{"id":"w7d3_b3_e1","exerciseId":"cable_crunch","exerciseName":"Cable Crunch","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":20}}]},{"id":"w7d3_b3_e2","exerciseId":"ab_wheel_rollout","exerciseName":"Ab Wheel Rollout","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}}]},{"id":"w7d3_b3_e3","exerciseId":"hanging_leg_raise","exerciseName":"Hanging Leg Raise","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}}]}],"notes":"4 rounds."}]},
+        {"id":"w7d4","dayNumber":4,"title":"Day 4 — Lower / Hinge","focus":"Hamstrings, Glutes","warmupId":"leg_hinge","mobilityId":"hip_flexor","blocks":[{"id":"w7d4_b1","type":"single","label":"Deadlift — Peak B","exercises":[{"id":"w7d4_b1_e1","exerciseId":"deadlift","exerciseName":"Deadlift","onerm":"deadlift","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.85,"onermKey":"deadlift"},"rest":180},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.90,"onermKey":"deadlift"},"rest":240},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":2},"load":{"type":"percentage_1rm","percentage":0.93,"onermKey":"deadlift"},"rest":300},{"id":"s4","setNumber":4,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"deadlift"},"rest":120}]}]},{"id":"w7d4_b2","type":"superset","label":"Superset — RDL / Nordic Curl","exercises":[{"id":"w7d4_b2_e1","exerciseId":"romanian_deadlift","exerciseName":"Romanian Deadlift","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":10}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":10}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":10}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":10}}]},{"id":"w7d4_b2_e2","exerciseId":"nordic_curl","exerciseName":"Nordic Curl","sets":[{"id":"s1","setNumber":1,"reps":{"type":"amrap"}},{"id":"s2","setNumber":2,"reps":{"type":"amrap"}},{"id":"s3","setNumber":3,"reps":{"type":"amrap"}}]}]},{"id":"w7d4_b3","type":"superset","label":"Calves","exercises":[{"id":"w7d4_b3_e1","exerciseId":"standing_calf_raise","exerciseName":"Standing Calf Raise","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":20}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":20}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":20}}]},{"id":"w7d4_b3_e2","exerciseId":"seated_calf_raise","exerciseName":"Seated Calf Raise","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":20}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":20}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":20}}]}]}]},
+        {"id":"w7d5","dayNumber":5,"title":"Day 5 — Upper Push","focus":"Shoulders, Upper Chest","warmupId":"push_specific","mobilityId":"shoulder","blocks":[{"id":"w7d5_b1","type":"single","label":"Incline Bench — Peak B","exercises":[{"id":"w7d5_b1_e1","exerciseId":"incline_barbell_bench_press","exerciseName":"Incline Barbell Bench Press","onerm":"incline_bench","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.85,"onermKey":"incline_bench"},"rest":180},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.90,"onermKey":"incline_bench"},"rest":240},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":2},"load":{"type":"percentage_1rm","percentage":0.93,"onermKey":"incline_bench"},"rest":300},{"id":"s4","setNumber":4,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"incline_bench"},"rest":120}]}]},{"id":"w7d5_b2","type":"single","label":"OHP — Peak B","exercises":[{"id":"w7d5_b2_e1","exerciseId":"overhead_press","exerciseName":"Overhead Press","onerm":"overhead_press","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.85,"onermKey":"overhead_press"},"rest":180},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.90,"onermKey":"overhead_press"},"rest":240},{"id":"s3","setNumber":3,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.85,"onermKey":"overhead_press"},"rest":180}]}]},{"id":"w7d5_b3","type":"giant_set","label":"Shoulder Giant Set","exercises":[{"id":"w7d5_b3_e1","exerciseId":"arnold_press","exerciseName":"Arnold Press","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":12}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":12}}]},{"id":"w7d5_b3_e2","exerciseId":"lateral_raise","exerciseName":"Lateral Raise","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":20}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":20}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":20}}]},{"id":"w7d5_b3_e3","exerciseId":"dips","exerciseName":"Dips","sets":[{"id":"s1","setNumber":1,"reps":{"type":"amrap"}},{"id":"s2","setNumber":2,"reps":{"type":"amrap"}},{"id":"s3","setNumber":3,"reps":{"type":"amrap"}}]}]}]},
+        {"id":"w7d6","dayNumber":6,"title":"Day 6 — Cardio & Core","focus":"Conditioning","warmupId":"upper_general","blocks":[{"id":"w7d6_b1","type":"cardio","label":"HIIT","cardio":{"modality":"HIIT","durationMinutes":25,"intervals":[{"id":"i1","workSeconds":45,"restSeconds":15,"rounds":12}],"notes":"Hardest HIIT yet. Bike or sled."}},{"id":"w7d6_b2","type":"circuit","label":"Core Circuit","exercises":[{"id":"w7d6_b2_e1","exerciseId":"cable_crunch","exerciseName":"Cable Crunch","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":20}}]},{"id":"w7d6_b2_e2","exerciseId":"hanging_leg_raise","exerciseName":"Hanging Leg Raise","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}}]},{"id":"w7d6_b2_e3","exerciseId":"ab_wheel_rollout","exerciseName":"Ab Wheel Rollout","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}}]},{"id":"w7d6_b2_e4","exerciseId":"plank","exerciseName":"Plank","sets":[{"id":"s1","setNumber":1,"reps":{"type":"time","value":60}}]}],"notes":"4 rounds."}]}
+      ]
+    },
+    {
+      "id": "week_8",
+      "weekNumber": 8,
+      "label": "Week 8 — Deload B",
+      "isDeload": true,
+      "days": [
+        {"id":"w8d1","dayNumber":1,"title":"Day 1 — Deload Upper Push","focus":"Chest, Shoulders","warmupId":"push_specific","mobilityId":"thoracic","blocks":[{"id":"w8d1_b1","type":"single","label":"Bench Press — Deload","exercises":[{"id":"w8d1_b1_e1","exerciseId":"barbell_bench_press","exerciseName":"Barbell Bench Press","onerm":"bench_press","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.60,"onermKey":"bench_press"},"rest":120},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.65,"onermKey":"bench_press"},"rest":120},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.65,"onermKey":"bench_press"},"rest":120}],"notes":"Deload — move well, stay fresh."}]},{"id":"w8d1_b2","type":"directive","label":"Deload Note","directive":"Block B deload. No AMRAP sets. All working sets at 60-65%. Extra rest, extra sleep. Focus on position and technique."}]},
+        {"id":"w8d2","dayNumber":2,"title":"Day 2 — Deload Upper Pull","focus":"Back, Biceps","warmupId":"pull_specific","mobilityId":"shoulder","blocks":[{"id":"w8d2_b1","type":"single","label":"Chin-Up — Deload","exercises":[{"id":"w8d2_b1_e1","exerciseId":"pull_up","exerciseName":"Chin-Up","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":5},"load":{"type":"bodyweight"},"rest":90},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":5},"load":{"type":"bodyweight"},"rest":90},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":5},"load":{"type":"bodyweight"},"rest":90}]}]},{"id":"w8d2_b2","type":"cardio","label":"Light Cardio","cardio":{"modality":"LISS","durationMinutes":20,"notes":"Easy pace."}}]},
+        {"id":"w8d3","dayNumber":3,"title":"Day 3 — Deload Lower","focus":"Quads, Hamstrings","warmupId":"leg_squat","mobilityId":"hip_flexor","blocks":[{"id":"w8d3_b1","type":"single","label":"Back Squat — Deload","exercises":[{"id":"w8d3_b1_e1","exerciseId":"barbell_back_squat","exerciseName":"Back Squat","onerm":"back_squat","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.60,"onermKey":"back_squat"},"rest":120},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.65,"onermKey":"back_squat"},"rest":120},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.65,"onermKey":"back_squat"},"rest":120}]}]}]},
+        {"id":"w8d4","dayNumber":4,"title":"Day 4 — Deload Hinge","focus":"Hamstrings","warmupId":"leg_hinge","mobilityId":"hip_flexor","blocks":[{"id":"w8d4_b1","type":"single","label":"Deadlift — Deload","exercises":[{"id":"w8d4_b1_e1","exerciseId":"deadlift","exerciseName":"Deadlift","onerm":"deadlift","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.60,"onermKey":"deadlift"},"rest":120},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.65,"onermKey":"deadlift"},"rest":120},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.65,"onermKey":"deadlift"},"rest":120}]}]}]}
+      ]
+    },
+    {
+      "id": "week_9",
+      "weekNumber": 9,
+      "label": "Week 9 — New Max Testing",
+      "isDeload": false,
+      "days": [
+        {"id":"w9d1","dayNumber":1,"title":"Day 1 — Max Bench Press","focus":"Chest","warmupId":"push_specific","mobilityId":"thoracic","blocks":[{"id":"w9d1_b1","type":"max_lift","label":"Bench Press — New Max","exercises":[{"id":"w9d1_b1_e1","exerciseId":"barbell_bench_press","exerciseName":"Barbell Bench Press","onerm":"bench_press","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.60,"onermKey":"bench_press"},"isWarmup":true},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.75,"onermKey":"bench_press"},"isWarmup":true},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":0.90,"onermKey":"bench_press"},"isWarmup":false},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":0.95,"onermKey":"bench_press"},"isWarmup":false},{"id":"s5","setNumber":5,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":1.02,"onermKey":"bench_press"},"isWarmup":false}],"notes":"Attempt a new PR. Update your 1RM after this session."}]}]},
+        {"id":"w9d2","dayNumber":2,"title":"Day 2 — Max Chin-Up","focus":"Back","warmupId":"pull_specific","mobilityId":"shoulder","blocks":[{"id":"w9d2_b1","type":"max_lift","label":"Weighted Chin-Up — New Max","exercises":[{"id":"w9d2_b1_e1","exerciseId":"pull_up","exerciseName":"Weighted Chin-Up","onerm":"chin_up","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":5},"load":{"type":"bodyweight"},"isWarmup":true},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":3},"load":{"type":"note","note":"+15kg"},"isWarmup":true},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":1},"load":{"type":"note","note":"+25kg"}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":1},"load":{"type":"note","note":"+30kg"}},{"id":"s5","setNumber":5,"reps":{"type":"fixed","value":1},"load":{"type":"note","note":"New PR attempt"}}],"notes":"Go for a new PR. Update 1RM."}]}]},
+        {"id":"w9d3","dayNumber":3,"title":"Day 3 — Max Front Squat","focus":"Quads","warmupId":"leg_squat","mobilityId":"ankle","blocks":[{"id":"w9d3_b1","type":"max_lift","label":"Front Squat — New Max","exercises":[{"id":"w9d3_b1_e1","exerciseId":"barbell_back_squat","exerciseName":"Front Squat","onerm":"front_squat","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.60,"onermKey":"front_squat"},"isWarmup":true},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.75,"onermKey":"front_squat"},"isWarmup":true},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":0.92,"onermKey":"front_squat"}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":0.97,"onermKey":"front_squat"}},{"id":"s5","setNumber":5,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":1.02,"onermKey":"front_squat"},"notes":"New PR attempt"}]}]}]},
+        {"id":"w9d4","dayNumber":4,"title":"Day 4 — Max Deadlift","focus":"Back, Hamstrings","warmupId":"leg_hinge","mobilityId":"hip_flexor","blocks":[{"id":"w9d4_b1","type":"max_lift","label":"Deadlift — New Max","exercises":[{"id":"w9d4_b1_e1","exerciseId":"deadlift","exerciseName":"Deadlift","onerm":"deadlift","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.60,"onermKey":"deadlift"},"isWarmup":true},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.75,"onermKey":"deadlift"},"isWarmup":true},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":0.92,"onermKey":"deadlift"}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":0.97,"onermKey":"deadlift"}},{"id":"s5","setNumber":5,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":1.02,"onermKey":"deadlift"},"notes":"New PR attempt"}]}]}]},
+        {"id":"w9d5","dayNumber":5,"title":"Day 5 — Max Incline Bench / OHP","focus":"Upper Chest, Shoulders","warmupId":"push_specific","mobilityId":"shoulder","blocks":[{"id":"w9d5_b1","type":"max_lift","label":"Incline Bench — New Max","exercises":[{"id":"w9d5_b1_e1","exerciseId":"incline_barbell_bench_press","exerciseName":"Incline Barbell Bench Press","onerm":"incline_bench","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.75,"onermKey":"incline_bench"},"isWarmup":true},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":0.92,"onermKey":"incline_bench"}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":1.02,"onermKey":"incline_bench"}}]}]},{"id":"w9d5_b2","type":"max_lift","label":"OHP — New Max","exercises":[{"id":"w9d5_b2_e1","exerciseId":"overhead_press","exerciseName":"Overhead Press","onerm":"overhead_press","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.75,"onermKey":"overhead_press"},"isWarmup":true},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":0.92,"onermKey":"overhead_press"}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":1.02,"onermKey":"overhead_press"}}]}]}]},
+        {"id":"w9d6","dayNumber":6,"title":"Day 6 — Max Back Squat / Strict Pull-Up","focus":"Quads, Back","warmupId":"leg_squat","blocks":[{"id":"w9d6_b1","type":"max_lift","label":"Back Squat — New Max","exercises":[{"id":"w9d6_b1_e1","exerciseId":"barbell_back_squat","exerciseName":"Back Squat","onerm":"back_squat","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.60,"onermKey":"back_squat"},"isWarmup":true},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.75,"onermKey":"back_squat"},"isWarmup":true},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":0.92,"onermKey":"back_squat"}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":1.02,"onermKey":"back_squat"}}]}]},{"id":"w9d6_b2","type":"max_lift","label":"Strict Pull-Up — Max Reps Test","exercises":[{"id":"w9d6_b2_e1","exerciseId":"pull_up","exerciseName":"Strict Pull-Up","onerm":"strict_pullups","sets":[{"id":"s1","setNumber":1,"reps":{"type":"amrap"},"load":{"type":"bodyweight"}},{"id":"s2","setNumber":2,"reps":{"type":"amrap"},"load":{"type":"bodyweight"}},{"id":"s3","setNumber":3,"reps":{"type":"amrap"},"load":{"type":"bodyweight"}}],"notes":"Record max reps. Rest fully between sets."}]}]}
+      ]
+    },
+    {
+      "id": "week_10",
+      "weekNumber": 10,
+      "label": "Week 10 — Block 3 Hypertrophy",
+      "isDeload": false,
+      "days": [
+        {"id":"w10d1","dayNumber":1,"title":"Day 1 — Upper Push","focus":"Chest, Shoulders, Triceps","warmupId":"push_specific","mobilityId":"thoracic","blocks":[{"id":"w10d1_b1","type":"single","label":"Bench Press — Block 3","exercises":[{"id":"w10d1_b1_e1","exerciseId":"barbell_bench_press","exerciseName":"Barbell Bench Press","onerm":"bench_press","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.77,"onermKey":"bench_press"},"rest":180},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"bench_press"},"rest":180},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"bench_press"},"rest":180},{"id":"s4","setNumber":4,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"bench_press"},"rest":180},{"id":"s5","setNumber":5,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.77,"onermKey":"bench_press"},"rest":120}]}]},{"id":"w10d1_b2","type":"superset","label":"Superset — Incline DB / Cable Fly","exercises":[{"id":"w10d1_b2_e1","exerciseId":"incline_dumbbell_press","exerciseName":"Incline Dumbbell Press","sets":[{"id":"s1","setNumber":1,"reps":{"type":"range","min":10,"max":12}},{"id":"s2","setNumber":2,"reps":{"type":"range","min":10,"max":12}},{"id":"s3","setNumber":3,"reps":{"type":"range","min":10,"max":12}},{"id":"s4","setNumber":4,"reps":{"type":"range","min":10,"max":12}}]},{"id":"w10d1_b2_e2","exerciseId":"cable_fly","exerciseName":"Cable Fly","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":15}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":15}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":15}}]}]},{"id":"w10d1_b3","type":"giant_set","label":"Shoulder & Tricep Giant Set","exercises":[{"id":"w10d1_b3_e1","exerciseId":"lateral_raise","exerciseName":"Lateral Raise","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":20}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":20}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":20}}]},{"id":"w10d1_b3_e2","exerciseId":"face_pull","exerciseName":"Face Pull","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":20}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":20}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":20}}]},{"id":"w10d1_b3_e3","exerciseId":"tricep_pushdown","exerciseName":"Tricep Pushdown","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":20}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":20}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":20}}]}]}]},
+        {"id":"w10d2","dayNumber":2,"title":"Day 2 — Upper Pull","focus":"Back, Biceps","warmupId":"pull_specific","mobilityId":"shoulder","blocks":[{"id":"w10d2_b1","type":"single","label":"Weighted Chin-Up — Block 3","exercises":[{"id":"w10d2_b1_e1","exerciseId":"pull_up","exerciseName":"Weighted Chin-Up","onerm":"chin_up","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.77,"onermKey":"chin_up"},"rest":180},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"chin_up"},"rest":180},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"chin_up"},"rest":180},{"id":"s4","setNumber":4,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"chin_up"},"rest":120}]}]},{"id":"w10d2_b2","type":"giant_set","label":"Back Giant Set","exercises":[{"id":"w10d2_b2_e1","exerciseId":"t_bar_row","exerciseName":"T-Bar Row","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":10}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":10}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":10}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":10}}]},{"id":"w10d2_b2_e2","exerciseId":"seated_cable_row","exerciseName":"Seated Cable Row","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":12}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":12}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":12}}]},{"id":"w10d2_b2_e3","exerciseId":"straight_arm_pulldown","exerciseName":"Straight-Arm Pulldown","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":15}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":15}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":15}}]}]},{"id":"w10d2_b3","type":"drop_set","label":"Drop Set — Hammer Curl","exercises":[{"id":"w10d2_b3_e1","exerciseId":"hammer_curl","exerciseName":"Hammer Curl","sets":[{"id":"s1","setNumber":1,"reps":{"type":"amrap"},"load":{"type":"rpe","rpe":9.0}},{"id":"s2","setNumber":2,"reps":{"type":"amrap"},"load":{"type":"note","note":"Drop 20%"},"rest":10},{"id":"s3","setNumber":3,"reps":{"type":"amrap"},"load":{"type":"note","note":"Drop 20%"},"rest":10}]}]}]},
+        {"id":"w10d3","dayNumber":3,"title":"Day 3 — Lower / Squat","focus":"Quads, Glutes","warmupId":"leg_squat","mobilityId":"ankle","blocks":[{"id":"w10d3_b1","type":"single","label":"Back Squat — Block 3","exercises":[{"id":"w10d3_b1_e1","exerciseId":"barbell_back_squat","exerciseName":"Back Squat","onerm":"back_squat","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.77,"onermKey":"back_squat"},"rest":180},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"back_squat"},"rest":180},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"back_squat"},"rest":180},{"id":"s4","setNumber":4,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"back_squat"},"rest":120}]}]},{"id":"w10d3_b2","type":"superset","label":"Superset — Hack Squat / Bulgarian Split Squat","exercises":[{"id":"w10d3_b2_e1","exerciseId":"hack_squat","exerciseName":"Hack Squat","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":10}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":10}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":10}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":10}}]},{"id":"w10d3_b2_e2","exerciseId":"bulgarian_split_squat","exerciseName":"Bulgarian Split Squat","perSide":true,"sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":12}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":12}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":12}}]}]},{"id":"w10d3_b3","type":"circuit","label":"Core Circuit","exercises":[{"id":"w10d3_b3_e1","exerciseId":"cable_crunch","exerciseName":"Cable Crunch","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":20}}]},{"id":"w10d3_b3_e2","exerciseId":"ab_wheel_rollout","exerciseName":"Ab Wheel Rollout","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}}]},{"id":"w10d3_b3_e3","exerciseId":"hanging_leg_raise","exerciseName":"Hanging Leg Raise","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}}]},{"id":"w10d3_b3_e4","exerciseId":"plank","exerciseName":"Plank","sets":[{"id":"s1","setNumber":1,"reps":{"type":"time","value":60}}]}],"notes":"4 rounds."}]},
+        {"id":"w10d4","dayNumber":4,"title":"Day 4 — Lower / Hinge","focus":"Hamstrings, Glutes","warmupId":"leg_hinge","mobilityId":"hip_flexor","blocks":[{"id":"w10d4_b1","type":"single","label":"Deadlift — Block 3","exercises":[{"id":"w10d4_b1_e1","exerciseId":"deadlift","exerciseName":"Deadlift","onerm":"deadlift","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.77,"onermKey":"deadlift"},"rest":180},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"deadlift"},"rest":180},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"deadlift"},"rest":180},{"id":"s4","setNumber":4,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"deadlift"},"rest":120}]}]},{"id":"w10d4_b2","type":"superset","label":"Superset — RDL / Seated Leg Curl","exercises":[{"id":"w10d4_b2_e1","exerciseId":"romanian_deadlift","exerciseName":"Romanian Deadlift","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":10}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":10}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":10}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":10}}]},{"id":"w10d4_b2_e2","exerciseId":"seated_leg_curl","exerciseName":"Seated Leg Curl","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":15}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":15}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":15}}]}]},{"id":"w10d4_b3","type":"superset","label":"Hip Thrust / Calves","exercises":[{"id":"w10d4_b3_e1","exerciseId":"hip_thrust","exerciseName":"Hip Thrust","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":15}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":15}}]},{"id":"w10d4_b3_e2","exerciseId":"standing_calf_raise","exerciseName":"Standing Calf Raise","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":25}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":25}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":25}}]}]}]},
+        {"id":"w10d5","dayNumber":5,"title":"Day 5 — Upper Push","focus":"Shoulders, Chest","warmupId":"push_specific","mobilityId":"thoracic","blocks":[{"id":"w10d5_b1","type":"single","label":"Incline Bench — Block 3","exercises":[{"id":"w10d5_b1_e1","exerciseId":"incline_barbell_bench_press","exerciseName":"Incline Barbell Bench Press","onerm":"incline_bench","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.77,"onermKey":"incline_bench"},"rest":180},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"incline_bench"},"rest":180},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"incline_bench"},"rest":180},{"id":"s4","setNumber":4,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"incline_bench"},"rest":120}]}]},{"id":"w10d5_b2","type":"single","label":"OHP — Block 3","exercises":[{"id":"w10d5_b2_e1","exerciseId":"overhead_press","exerciseName":"Overhead Press","onerm":"overhead_press","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.72,"onermKey":"overhead_press"},"rest":150},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.77,"onermKey":"overhead_press"},"rest":150},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.82,"onermKey":"overhead_press"},"rest":150},{"id":"s4","setNumber":4,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.77,"onermKey":"overhead_press"},"rest":120}]}]},{"id":"w10d5_b3","type":"giant_set","label":"Tricep Giant Set","exercises":[{"id":"w10d5_b3_e1","exerciseId":"close_grip_bench_press","exerciseName":"Close-Grip Bench Press","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":10}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":10}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":10}}]},{"id":"w10d5_b3_e2","exerciseId":"skull_crushers","exerciseName":"Skull Crushers","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":12}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":12}}]},{"id":"w10d5_b3_e3","exerciseId":"tricep_pushdown","exerciseName":"Tricep Pushdown","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":20}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":20}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":20}}]}]}]},
+        {"id":"w10d6","dayNumber":6,"title":"Day 6 — Cardio & Core","focus":"Conditioning","warmupId":"upper_general","blocks":[{"id":"w10d6_b1","type":"cardio","label":"HIIT","cardio":{"modality":"HIIT","durationMinutes":25,"intervals":[{"id":"i1","workSeconds":40,"restSeconds":20,"rounds":12}],"notes":"High intensity."}},{"id":"w10d6_b2","type":"circuit","label":"Core Circuit","exercises":[{"id":"w10d6_b2_e1","exerciseId":"cable_crunch","exerciseName":"Cable Crunch","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":20}}]},{"id":"w10d6_b2_e2","exerciseId":"decline_crunch","exerciseName":"Decline Crunch","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}}]},{"id":"w10d6_b2_e3","exerciseId":"hanging_leg_raise","exerciseName":"Hanging Leg Raise","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}}]},{"id":"w10d6_b2_e4","exerciseId":"plank","exerciseName":"Plank","sets":[{"id":"s1","setNumber":1,"reps":{"type":"time","value":90}}]}],"notes":"4 rounds."}]}
+      ]
+    },
+    {
+      "id": "week_11",
+      "weekNumber": 11,
+      "label": "Week 11 — Peak Block",
+      "isDeload": false,
+      "days": [
+        {"id":"w11d1","dayNumber":1,"title":"Day 1 — Upper Push","focus":"Chest, Shoulders, Triceps","warmupId":"push_specific","mobilityId":"thoracic","blocks":[{"id":"w11d1_b1","type":"single","label":"Bench Press — Peak","exercises":[{"id":"w11d1_b1_e1","exerciseId":"barbell_bench_press","exerciseName":"Barbell Bench Press","onerm":"bench_press","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"bench_press"},"rest":240},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.92,"onermKey":"bench_press"},"rest":240},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":2},"load":{"type":"percentage_1rm","percentage":0.95,"onermKey":"bench_press"},"rest":300},{"id":"s4","setNumber":4,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.90,"onermKey":"bench_press"},"rest":180},{"id":"s5","setNumber":5,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.85,"onermKey":"bench_press"},"rest":120}]}]},{"id":"w11d1_b2","type":"superset","label":"Superset — Cable Fly / DB Fly","exercises":[{"id":"w11d1_b2_e1","exerciseId":"cable_fly","exerciseName":"Cable Fly","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":15}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":15}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":15}}]},{"id":"w11d1_b2_e2","exerciseId":"dumbbell_fly","exerciseName":"Dumbbell Fly","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":12}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":12}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":12}}]}]},{"id":"w11d1_b3","type":"fascialPump","label":"Chest & Shoulder Pump Finisher","exercises":[{"id":"w11d1_b3_e1","exerciseId":"push_up","exerciseName":"Push-Up","sets":[{"id":"s1","setNumber":1,"reps":{"type":"amrap"},"rest":30},{"id":"s2","setNumber":2,"reps":{"type":"amrap"},"rest":30},{"id":"s3","setNumber":3,"reps":{"type":"amrap"},"rest":30},{"id":"s4","setNumber":4,"reps":{"type":"amrap"},"rest":30}]}]}]},
+        {"id":"w11d2","dayNumber":2,"title":"Day 2 — Upper Pull","focus":"Back, Biceps","warmupId":"pull_specific","mobilityId":"shoulder","blocks":[{"id":"w11d2_b1","type":"single","label":"Weighted Chin-Up — Peak","exercises":[{"id":"w11d2_b1_e1","exerciseId":"pull_up","exerciseName":"Weighted Chin-Up","onerm":"chin_up","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"chin_up"},"rest":240},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.92,"onermKey":"chin_up"},"rest":240},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":2},"load":{"type":"percentage_1rm","percentage":0.95,"onermKey":"chin_up"},"rest":300},{"id":"s4","setNumber":4,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.90,"onermKey":"chin_up"},"rest":120}]}]},{"id":"w11d2_b2","type":"giant_set","label":"Back Giant Set","exercises":[{"id":"w11d2_b2_e1","exerciseId":"barbell_row","exerciseName":"Barbell Row","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":10}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":10}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":10}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":10}}]},{"id":"w11d2_b2_e2","exerciseId":"lat_pulldown","exerciseName":"Lat Pulldown","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":12}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":12}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":12}}]},{"id":"w11d2_b2_e3","exerciseId":"straight_arm_pulldown","exerciseName":"Straight-Arm Pulldown","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":15}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":15}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":15}}]}]},{"id":"w11d2_b3","type":"fascialPump","label":"Bicep Pump","exercises":[{"id":"w11d2_b3_e1","exerciseId":"cable_curl","exerciseName":"Cable Curl","sets":[{"id":"s1","setNumber":1,"reps":{"type":"amrap"},"rest":30},{"id":"s2","setNumber":2,"reps":{"type":"amrap"},"rest":30},{"id":"s3","setNumber":3,"reps":{"type":"amrap"},"rest":30},{"id":"s4","setNumber":4,"reps":{"type":"amrap"},"rest":30},{"id":"s5","setNumber":5,"reps":{"type":"amrap"},"rest":30}]}]}]},
+        {"id":"w11d3","dayNumber":3,"title":"Day 3 — Lower / Squat","focus":"Quads, Glutes","warmupId":"leg_squat","mobilityId":"ankle","blocks":[{"id":"w11d3_b1","type":"single","label":"Front Squat — Peak","exercises":[{"id":"w11d3_b1_e1","exerciseId":"barbell_back_squat","exerciseName":"Front Squat","onerm":"front_squat","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"front_squat"},"rest":240},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.92,"onermKey":"front_squat"},"rest":240},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":2},"load":{"type":"percentage_1rm","percentage":0.95,"onermKey":"front_squat"},"rest":300},{"id":"s4","setNumber":4,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.90,"onermKey":"front_squat"},"rest":180}]}]},{"id":"w11d3_b2","type":"superset","label":"Superset — Hack Squat / Leg Extension","exercises":[{"id":"w11d3_b2_e1","exerciseId":"hack_squat","exerciseName":"Hack Squat","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":10}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":10}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":10}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":10}}]},{"id":"w11d3_b2_e2","exerciseId":"leg_extension","exerciseName":"Leg Extension","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":15}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":15}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":15}}]}]},{"id":"w11d3_b3","type":"circuit","label":"Core Circuit","exercises":[{"id":"w11d3_b3_e1","exerciseId":"cable_crunch","exerciseName":"Cable Crunch","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":20}}]},{"id":"w11d3_b3_e2","exerciseId":"ab_wheel_rollout","exerciseName":"Ab Wheel Rollout","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}}]},{"id":"w11d3_b3_e3","exerciseId":"hanging_leg_raise","exerciseName":"Hanging Leg Raise","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":20}}]},{"id":"w11d3_b3_e4","exerciseId":"plank","exerciseName":"Plank","sets":[{"id":"s1","setNumber":1,"reps":{"type":"time","value":90}}]}],"notes":"4 rounds."}]},
+        {"id":"w11d4","dayNumber":4,"title":"Day 4 — Lower / Hinge","focus":"Hamstrings, Glutes","warmupId":"leg_hinge","mobilityId":"hip_flexor","blocks":[{"id":"w11d4_b1","type":"single","label":"Deadlift — Peak","exercises":[{"id":"w11d4_b1_e1","exerciseId":"deadlift","exerciseName":"Deadlift","onerm":"deadlift","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"deadlift"},"rest":240},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.92,"onermKey":"deadlift"},"rest":240},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":2},"load":{"type":"percentage_1rm","percentage":0.95,"onermKey":"deadlift"},"rest":300},{"id":"s4","setNumber":4,"reps":{"type":"amrap"},"load":{"type":"percentage_1rm","percentage":0.90,"onermKey":"deadlift"},"rest":120}]}]},{"id":"w11d4_b2","type":"superset","label":"Superset — Nordic Curl / Seated Leg Curl","exercises":[{"id":"w11d4_b2_e1","exerciseId":"nordic_curl","exerciseName":"Nordic Curl","sets":[{"id":"s1","setNumber":1,"reps":{"type":"amrap"}},{"id":"s2","setNumber":2,"reps":{"type":"amrap"}},{"id":"s3","setNumber":3,"reps":{"type":"amrap"}},{"id":"s4","setNumber":4,"reps":{"type":"amrap"}}]},{"id":"w11d4_b2_e2","exerciseId":"seated_leg_curl","exerciseName":"Seated Leg Curl","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":15}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":15}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":15}}]}]},{"id":"w11d4_b3","type":"cardio","label":"LISS","cardio":{"modality":"LISS","durationMinutes":35,"notes":"65% max HR."}}]},
+        {"id":"w11d5","dayNumber":5,"title":"Day 5 — Upper Push","focus":"Shoulders, Triceps","warmupId":"push_specific","mobilityId":"shoulder","blocks":[{"id":"w11d5_b1","type":"single","label":"OHP — Peak","exercises":[{"id":"w11d5_b1_e1","exerciseId":"overhead_press","exerciseName":"Overhead Press","onerm":"overhead_press","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.87,"onermKey":"overhead_press"},"rest":240},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.92,"onermKey":"overhead_press"},"rest":240},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":2},"load":{"type":"percentage_1rm","percentage":0.95,"onermKey":"overhead_press"},"rest":300}]}]},{"id":"w11d5_b2","type":"giant_set","label":"Shoulder Pump Giant Set","exercises":[{"id":"w11d5_b2_e1","exerciseId":"dumbbell_shoulder_press","exerciseName":"Dumbbell Shoulder Press","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":12}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":12}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":12}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":12}}]},{"id":"w11d5_b2_e2","exerciseId":"lateral_raise","exerciseName":"Lateral Raise","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":20}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":20}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":20}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":20}}]},{"id":"w11d5_b2_e3","exerciseId":"overhead_tricep_extension","exerciseName":"Overhead Tricep Extension","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":15}},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":15}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":15}}]}]}]},
+        {"id":"w11d6","dayNumber":6,"title":"Day 6 — Cardio & Core","focus":"Conditioning","warmupId":"upper_general","blocks":[{"id":"w11d6_b1","type":"cardio","label":"HIIT","cardio":{"modality":"HIIT","durationMinutes":30,"intervals":[{"id":"i1","workSeconds":45,"restSeconds":15,"rounds":15}],"notes":"Final HIIT block of the program. Give everything."}},{"id":"w11d6_b2","type":"circuit","label":"Core Circuit","exercises":[{"id":"w11d6_b2_e1","exerciseId":"cable_crunch","exerciseName":"Cable Crunch","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":20}}]},{"id":"w11d6_b2_e2","exerciseId":"hanging_leg_raise","exerciseName":"Hanging Leg Raise","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":20}}]},{"id":"w11d6_b2_e3","exerciseId":"ab_wheel_rollout","exerciseName":"Ab Wheel Rollout","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":15}}]},{"id":"w11d6_b2_e4","exerciseId":"plank","exerciseName":"Plank","sets":[{"id":"s1","setNumber":1,"reps":{"type":"time","value":120}}]}],"notes":"5 rounds."}]}
+      ]
+    },
+    {
+      "id": "week_12",
+      "weekNumber": 12,
+      "label": "Week 12 — Final Deload / Test Week",
+      "isDeload": true,
+      "days": [
+        {"id":"w12d1","dayNumber":1,"title":"Day 1 — Final Max Bench","focus":"Chest","warmupId":"push_specific","mobilityId":"thoracic","blocks":[{"id":"w12d1_b1","type":"max_lift","label":"Bench Press — Final Max Test","exercises":[{"id":"w12d1_b1_e1","exerciseId":"barbell_bench_press","exerciseName":"Barbell Bench Press","onerm":"bench_press","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.60,"onermKey":"bench_press"},"isWarmup":true},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.75,"onermKey":"bench_press"},"isWarmup":true},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":0.90,"onermKey":"bench_press"}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":0.95,"onermKey":"bench_press"}},{"id":"s5","setNumber":5,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":1.05,"onermKey":"bench_press"}}],"notes":"Final PR attempt. Update your 1RM."}]},{"id":"w12d1_b2","type":"directive","label":"End of Program","directive":"Week 12 is your final test + deload. Attempt new maxes on your big lifts, then rest. Reflect on your progress over 12 weeks. Update all 1RM values and decide on your next program."}]},
+        {"id":"w12d2","dayNumber":2,"title":"Day 2 — Final Max Deadlift","focus":"Back, Hamstrings","warmupId":"leg_hinge","blocks":[{"id":"w12d2_b1","type":"max_lift","label":"Deadlift — Final Max","exercises":[{"id":"w12d2_b1_e1","exerciseId":"deadlift","exerciseName":"Deadlift","onerm":"deadlift","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.60,"onermKey":"deadlift"},"isWarmup":true},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.75,"onermKey":"deadlift"},"isWarmup":true},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":0.92,"onermKey":"deadlift"}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":0.97,"onermKey":"deadlift"}},{"id":"s5","setNumber":5,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":1.05,"onermKey":"deadlift"}}],"notes":"Final PR attempt."}]}]},
+        {"id":"w12d3","dayNumber":3,"title":"Day 3 — Final Max Squat","focus":"Quads","warmupId":"leg_squat","blocks":[{"id":"w12d3_b1","type":"max_lift","label":"Back Squat — Final Max","exercises":[{"id":"w12d3_b1_e1","exerciseId":"barbell_back_squat","exerciseName":"Back Squat","onerm":"back_squat","sets":[{"id":"s1","setNumber":1,"reps":{"type":"fixed","value":5},"load":{"type":"percentage_1rm","percentage":0.60,"onermKey":"back_squat"},"isWarmup":true},{"id":"s2","setNumber":2,"reps":{"type":"fixed","value":3},"load":{"type":"percentage_1rm","percentage":0.75,"onermKey":"back_squat"},"isWarmup":true},{"id":"s3","setNumber":3,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":0.92,"onermKey":"back_squat"}},{"id":"s4","setNumber":4,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":0.97,"onermKey":"back_squat"}},{"id":"s5","setNumber":5,"reps":{"type":"fixed","value":1},"load":{"type":"percentage_1rm","percentage":1.05,"onermKey":"back_squat"}}],"notes":"Final PR attempt."}]}]},
+        {"id":"w12d4","dayNumber":4,"title":"Day 4 — Recovery","focus":"Active Recovery","warmupId":"upper_general","blocks":[{"id":"w12d4_b1","type":"cardio","label":"Easy Cardio","cardio":{"modality":"LISS","durationMinutes":30,"notes":"Easy walk or light bike. Flush the legs."}},{"id":"w12d4_b2","type":"directive","label":"Congratulations","directive":"You have completed the 12-Week Lean Program. Take 2-3 days of full rest before starting your next training block."}]}
+      ]
+    }
+  ]
+}

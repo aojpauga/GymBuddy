@@ -2,11 +2,14 @@ import SwiftUI
 
 struct ProgramListView: View {
     private let programs = ProgramService.shared.programs
+    @ObservedObject private var userData = UserDataService.shared
+    @State private var showingOneRM = false
 
     var body: some View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 16) {
+                    oneRMBanner
                     ForEach(programs) { program in
                         NavigationLink {
                             ProgramDetailView(program: program)
@@ -21,7 +24,49 @@ struct ProgramListView: View {
             .background(Color(.systemGroupedBackground))
             .navigationTitle("Programs")
             .navigationBarTitleDisplayMode(.large)
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button {
+                        showingOneRM = true
+                    } label: {
+                        Label("1RM", systemImage: "scalemass")
+                    }
+                }
+            }
+            .sheet(isPresented: $showingOneRM) {
+                OneRMSetupView()
+            }
         }
+    }
+
+    private var oneRMBanner: some View {
+        let hasMaxes = !userData.oneRepMaxes.lifts.isEmpty
+        return Button {
+            showingOneRM = true
+        } label: {
+            HStack(spacing: 12) {
+                Image(systemName: hasMaxes ? "checkmark.circle.fill" : "exclamationmark.circle.fill")
+                    .font(.title3)
+                    .foregroundStyle(hasMaxes ? .green : .orange)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(hasMaxes ? "1RM Values Set" : "Set Your 1 Rep Maxes")
+                        .font(.subheadline)
+                        .fontWeight(.medium)
+                        .foregroundStyle(.primary)
+                    Text(hasMaxes ? "Tap to update your maxes" : "Required for percentage-based loading")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                }
+                Spacer()
+                Image(systemName: "chevron.right")
+                    .font(.caption)
+                    .foregroundStyle(.tertiary)
+            }
+            .padding(14)
+            .background(Color(.secondarySystemGroupedBackground))
+            .clipShape(RoundedRectangle(cornerRadius: 12))
+        }
+        .buttonStyle(.plain)
     }
 }
 

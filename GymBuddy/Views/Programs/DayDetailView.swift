@@ -3,11 +3,13 @@ import SwiftUI
 struct DayDetailView: View {
     let day: ProgramDay
     let program: PrebuiltProgram
+    @State private var showingSession = false
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
                 headerSection
+                startButton
                 if day.warmupId != nil || day.mobilityId != nil {
                     routinesSection
                     Divider()
@@ -19,6 +21,23 @@ struct DayDetailView: View {
         .background(Color(.systemGroupedBackground))
         .navigationTitle(day.title)
         .navigationBarTitleDisplayMode(.large)
+        .fullScreenCover(isPresented: $showingSession) {
+            WorkoutSessionView(program: program, day: day)
+        }
+    }
+
+    private var startButton: some View {
+        Button {
+            showingSession = true
+        } label: {
+            Label("Start Workout", systemImage: "play.fill")
+                .font(.headline)
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 14)
+                .background(Color.accentColor)
+                .foregroundStyle(.white)
+                .clipShape(RoundedRectangle(cornerRadius: 12))
+        }
     }
 
     // MARK: - Header
