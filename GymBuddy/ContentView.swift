@@ -9,7 +9,16 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        ExerciseListView()
+        TabView {
+            ProgramListView()
+                .tabItem {
+                    Label("Programs", systemImage: "list.bullet.clipboard")
+                }
+            ExerciseListView()
+                .tabItem {
+                    Label("Exercises", systemImage: "dumbbell")
+                }
+        }
     }
 }
 

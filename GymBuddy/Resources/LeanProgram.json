@@ -1,0 +1,1763 @@
+{
+  "id": "lean_program",
+  "name": "Lean Program",
+  "subtitle": "12-Week Cut & Conditioning",
+  "goal": "lean",
+  "durationWeeks": 12,
+  "daysPerWeek": 6,
+  "difficulty": "advanced",
+  "description": "A 12-week fat-loss focused program combining percentage-based strength work, high-volume hypertrophy, and conditioning. Built around a 3-week loading block followed by a 1-week deload. Requires access to a fully equipped gym.",
+  "warmupLibrary": {
+    "upper_general": {
+      "id": "upper_general",
+      "name": "Upper Body General Warmup",
+      "exercises": [
+        {"id": "ug1", "name": "Arm Circles", "reps": {"type": "fixed", "value": 15}, "sets": 2, "perSide": false},
+        {"id": "ug2", "name": "Band Pull-Apart", "reps": {"type": "fixed", "value": 15}, "sets": 2, "perSide": false},
+        {"id": "ug3", "name": "Face Pull (light band)", "reps": {"type": "fixed", "value": 15}, "sets": 2, "perSide": false},
+        {"id": "ug4", "name": "Cat-Cow", "reps": {"type": "fixed", "value": 10}, "sets": 1, "perSide": false}
+      ]
+    },
+    "lower_general": {
+      "id": "lower_general",
+      "name": "Lower Body General Warmup",
+      "exercises": [
+        {"id": "lg1", "name": "Glute Bridge", "reps": {"type": "fixed", "value": 15}, "sets": 2, "perSide": false},
+        {"id": "lg2", "name": "Bodyweight Squat", "reps": {"type": "fixed", "value": 15}, "sets": 2, "perSide": false},
+        {"id": "lg3", "name": "Leg Swing", "reps": {"type": "fixed", "value": 10}, "sets": 2, "perSide": true},
+        {"id": "lg4", "name": "Hip Circle", "reps": {"type": "fixed", "value": 10}, "sets": 2, "perSide": true}
+      ]
+    },
+    "push_specific": {
+      "id": "push_specific",
+      "name": "Push Day Warmup",
+      "exercises": [
+        {"id": "ps1", "name": "Shoulder CARs", "reps": {"type": "fixed", "value": 5}, "sets": 2, "perSide": true},
+        {"id": "ps2", "name": "Pushup", "reps": {"type": "fixed", "value": 10}, "sets": 2, "perSide": false},
+        {"id": "ps3", "name": "Band Pull-Apart", "reps": {"type": "fixed", "value": 15}, "sets": 2, "perSide": false}
+      ]
+    },
+    "pull_specific": {
+      "id": "pull_specific",
+      "name": "Pull Day Warmup",
+      "exercises": [
+        {"id": "pl1", "name": "Dead Hang", "reps": {"type": "time", "value": 30}, "sets": 2, "perSide": false},
+        {"id": "pl2", "name": "Scapular Pullup", "reps": {"type": "fixed", "value": 10}, "sets": 2, "perSide": false},
+        {"id": "pl3", "name": "Band Row", "reps": {"type": "fixed", "value": 15}, "sets": 2, "perSide": false}
+      ]
+    },
+    "leg_squat": {
+      "id": "leg_squat",
+      "name": "Squat Day Warmup",
+      "exercises": [
+        {"id": "ls1", "name": "Hip 90/90 Stretch", "reps": {"type": "time", "value": 30}, "sets": 2, "perSide": true},
+        {"id": "ls2", "name": "Goblet Squat (light)", "reps": {"type": "fixed", "value": 10}, "sets": 2, "perSide": false},
+        {"id": "ls3", "name": "Ankle Circle", "reps": {"type": "fixed", "value": 10}, "sets": 2, "perSide": true},
+        {"id": "ls4", "name": "Glute Bridge", "reps": {"type": "fixed", "value": 15}, "sets": 2, "perSide": false}
+      ]
+    },
+    "leg_hinge": {
+      "id": "leg_hinge",
+      "name": "Hinge Day Warmup",
+      "exercises": [
+        {"id": "lh1", "name": "Good Morning (bodyweight)", "reps": {"type": "fixed", "value": 10}, "sets": 2, "perSide": false},
+        {"id": "lh2", "name": "Romanian Deadlift (empty bar)", "reps": {"type": "fixed", "value": 10}, "sets": 2, "perSide": false},
+        {"id": "lh3", "name": "Hip Flexor Stretch", "reps": {"type": "time", "value": 30}, "sets": 2, "perSide": true}
+      ]
+    }
+  },
+  "mobilityLibrary": {
+    "thoracic": {
+      "id": "thoracic",
+      "name": "Thoracic Mobility",
+      "exercises": [
+        {"id": "th1", "name": "Thoracic Extension over Foam Roller", "reps": {"type": "fixed", "value": 10}, "sets": 2},
+        {"id": "th2", "name": "Thread the Needle", "reps": {"type": "fixed", "value": 8}, "sets": 2, "perSide": true}
+      ]
+    },
+    "hip_flexor": {
+      "id": "hip_flexor",
+      "name": "Hip Flexor & Quad Mobility",
+      "exercises": [
+        {"id": "hf1", "name": "Couch Stretch", "reps": {"type": "time", "value": 60}, "sets": 2, "perSide": true},
+        {"id": "hf2", "name": "Pigeon Pose", "reps": {"type": "time", "value": 45}, "sets": 2, "perSide": true}
+      ]
+    },
+    "shoulder": {
+      "id": "shoulder",
+      "name": "Shoulder Mobility",
+      "exercises": [
+        {"id": "sh1", "name": "Wall Slides", "reps": {"type": "fixed", "value": 10}, "sets": 2},
+        {"id": "sh2", "name": "Doorway Stretch", "reps": {"type": "time", "value": 30}, "sets": 2, "perSide": true},
+        {"id": "sh3", "name": "Sleeper Stretch", "reps": {"type": "time", "value": 30}, "sets": 2, "perSide": true}
+      ]
+    },
+    "ankle": {
+      "id": "ankle",
+      "name": "Ankle Mobility",
+      "exercises": [
+        {"id": "an1", "name": "Ankle CARs", "reps": {"type": "fixed", "value": 8}, "sets": 2, "perSide": true},
+        {"id": "an2", "name": "Wall Ankle Stretch", "reps": {"type": "fixed", "value": 10}, "sets": 2, "perSide": true}
+      ]
+    }
+  },
+  "weeks": [
+    {
+      "id": "week_1",
+      "weekNumber": 1,
+      "label": "Week 1 — Max Testing",
+      "isDeload": false,
+      "days": [
+        {
+          "id": "w1d1",
+          "dayNumber": 1,
+          "title": "Day 1 — Upper Push / Max Bench",
+          "focus": "Chest, Shoulders, Triceps",
+          "warmupId": "push_specific",
+          "mobilityId": "thoracic",
+          "blocks": [
+            {
+              "id": "w1d1_b1",
+              "type": "max_lift",
+              "label": "Bench Press Max Testing",
+              "exercises": [
+                {
+                  "id": "w1d1_b1_e1",
+                  "exerciseId": "barbell_bench_press",
+                  "exerciseName": "Barbell Bench Press",
+                  "onerm": "bench_press",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 10}, "load": {"type": "percentage_1rm", "percentage": 0.50, "onermKey": "bench_press"}, "isWarmup": true},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.65, "onermKey": "bench_press"}, "isWarmup": true},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 3}, "load": {"type": "percentage_1rm", "percentage": 0.75, "onermKey": "bench_press"}, "isWarmup": true},
+                    {"id": "s4", "setNumber": 4, "reps": {"type": "fixed", "value": 2}, "load": {"type": "percentage_1rm", "percentage": 0.85, "onermKey": "bench_press"}, "isWarmup": true},
+                    {"id": "s5", "setNumber": 5, "reps": {"type": "fixed", "value": 1}, "load": {"type": "percentage_1rm", "percentage": 0.90, "onermKey": "bench_press"}, "isWarmup": false},
+                    {"id": "s6", "setNumber": 6, "reps": {"type": "fixed", "value": 1}, "load": {"type": "percentage_1rm", "percentage": 0.95, "onermKey": "bench_press"}, "isWarmup": false},
+                    {"id": "s7", "setNumber": 7, "reps": {"type": "fixed", "value": 1}, "load": {"type": "percentage_1rm", "percentage": 1.00, "onermKey": "bench_press"}, "isWarmup": false}
+                  ],
+                  "notes": "Record your true 1RM. Rest 3–5 min between heavy singles."
+                }
+              ]
+            },
+            {
+              "id": "w1d1_b2",
+              "type": "superset",
+              "label": "Superset A — Incline Press / Cable Fly",
+              "exercises": [
+                {
+                  "id": "w1d1_b2_e1",
+                  "exerciseId": "incline_barbell_bench_press",
+                  "exerciseName": "Incline Barbell Bench Press",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "range", "min": 8, "max": 10}, "load": {"type": "rpe", "rpe": 7.0}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "range", "min": 8, "max": 10}, "load": {"type": "rpe", "rpe": 7.0}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "range", "min": 8, "max": 10}, "load": {"type": "rpe", "rpe": 7.0}}
+                  ]
+                },
+                {
+                  "id": "w1d1_b2_e2",
+                  "exerciseId": "cable_fly",
+                  "exerciseName": "Cable Fly",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 15}, "load": {"type": "rpe", "rpe": 6.0}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 15}, "load": {"type": "rpe", "rpe": 6.0}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 15}, "load": {"type": "rpe", "rpe": 6.0}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w1d1_b3",
+              "type": "superset",
+              "label": "Superset B — Lateral Raise / Tricep Pushdown",
+              "exercises": [
+                {
+                  "id": "w1d1_b3_e1",
+                  "exerciseId": "lateral_raise",
+                  "exerciseName": "Lateral Raise",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 15}}
+                  ]
+                },
+                {
+                  "id": "w1d1_b3_e2",
+                  "exerciseId": "tricep_pushdown",
+                  "exerciseName": "Tricep Pushdown",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 12}}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w1d2",
+          "dayNumber": 2,
+          "title": "Day 2 — Upper Pull / Max Chin-Up",
+          "focus": "Back, Biceps, Rear Delts",
+          "warmupId": "pull_specific",
+          "mobilityId": "shoulder",
+          "blocks": [
+            {
+              "id": "w1d2_b1",
+              "type": "max_lift",
+              "label": "Weighted Chin-Up Max Testing",
+              "exercises": [
+                {
+                  "id": "w1d2_b1_e1",
+                  "exerciseId": "pull_up",
+                  "exerciseName": "Weighted Chin-Up",
+                  "onerm": "chin_up",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 5}, "load": {"type": "bodyweight"}, "isWarmup": true},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 3}, "load": {"type": "note", "note": "+10kg"}, "isWarmup": true},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 2}, "load": {"type": "note", "note": "+20kg"}, "isWarmup": true},
+                    {"id": "s4", "setNumber": 4, "reps": {"type": "fixed", "value": 1}, "load": {"type": "note", "note": "+25kg"}, "isWarmup": false},
+                    {"id": "s5", "setNumber": 5, "reps": {"type": "fixed", "value": 1}, "load": {"type": "note", "note": "+30kg"}, "isWarmup": false},
+                    {"id": "s6", "setNumber": 6, "reps": {"type": "amrap"}, "load": {"type": "note", "note": "Max load possible"}, "isWarmup": false}
+                  ],
+                  "notes": "Full dead hang at bottom, chin clearly over bar at top. Record total added weight."
+                }
+              ]
+            },
+            {
+              "id": "w1d2_b2",
+              "type": "superset",
+              "label": "Superset A — Barbell Row / Face Pull",
+              "exercises": [
+                {
+                  "id": "w1d2_b2_e1",
+                  "exerciseId": "barbell_row",
+                  "exerciseName": "Barbell Row",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "range", "min": 8, "max": 10}, "load": {"type": "rpe", "rpe": 7.0}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "range", "min": 8, "max": 10}, "load": {"type": "rpe", "rpe": 7.0}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "range", "min": 8, "max": 10}, "load": {"type": "rpe", "rpe": 7.0}}
+                  ]
+                },
+                {
+                  "id": "w1d2_b2_e2",
+                  "exerciseId": "face_pull",
+                  "exerciseName": "Face Pull",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 20}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 20}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 20}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w1d2_b3",
+              "type": "superset",
+              "label": "Superset B — Dumbbell Curl / Hammer Curl",
+              "exercises": [
+                {
+                  "id": "w1d2_b3_e1",
+                  "exerciseId": "dumbbell_curl",
+                  "exerciseName": "Dumbbell Curl",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 12}}
+                  ]
+                },
+                {
+                  "id": "w1d2_b3_e2",
+                  "exerciseId": "hammer_curl",
+                  "exerciseName": "Hammer Curl",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 12}}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w1d3",
+          "dayNumber": 3,
+          "title": "Day 3 — Lower / Max Front Squat",
+          "focus": "Quads, Glutes, Core",
+          "warmupId": "leg_squat",
+          "mobilityId": "hip_flexor",
+          "blocks": [
+            {
+              "id": "w1d3_b1",
+              "type": "max_lift",
+              "label": "Front Squat Max Testing",
+              "exercises": [
+                {
+                  "id": "w1d3_b1_e1",
+                  "exerciseId": "barbell_back_squat",
+                  "exerciseName": "Front Squat",
+                  "onerm": "front_squat",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 8}, "load": {"type": "percentage_1rm", "percentage": 0.50, "onermKey": "front_squat"}, "isWarmup": true},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.65, "onermKey": "front_squat"}, "isWarmup": true},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 3}, "load": {"type": "percentage_1rm", "percentage": 0.75, "onermKey": "front_squat"}, "isWarmup": true},
+                    {"id": "s4", "setNumber": 4, "reps": {"type": "fixed", "value": 2}, "load": {"type": "percentage_1rm", "percentage": 0.85, "onermKey": "front_squat"}, "isWarmup": true},
+                    {"id": "s5", "setNumber": 5, "reps": {"type": "fixed", "value": 1}, "load": {"type": "percentage_1rm", "percentage": 0.90, "onermKey": "front_squat"}, "isWarmup": false},
+                    {"id": "s6", "setNumber": 6, "reps": {"type": "fixed", "value": 1}, "load": {"type": "percentage_1rm", "percentage": 0.95, "onermKey": "front_squat"}, "isWarmup": false},
+                    {"id": "s7", "setNumber": 7, "reps": {"type": "fixed", "value": 1}, "load": {"type": "percentage_1rm", "percentage": 1.00, "onermKey": "front_squat"}, "isWarmup": false}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w1d3_b2",
+              "type": "superset",
+              "label": "Superset A — Leg Press / Leg Extension",
+              "exercises": [
+                {
+                  "id": "w1d3_b2_e1",
+                  "exerciseId": "leg_press",
+                  "exerciseName": "Leg Press",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}, "load": {"type": "rpe", "rpe": 7.0}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 12}, "load": {"type": "rpe", "rpe": 7.0}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 12}, "load": {"type": "rpe", "rpe": 7.0}}
+                  ]
+                },
+                {
+                  "id": "w1d3_b2_e2",
+                  "exerciseId": "leg_extension",
+                  "exerciseName": "Leg Extension",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 15}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w1d3_b3",
+              "type": "single",
+              "label": "Core — Plank",
+              "exercises": [
+                {
+                  "id": "w1d3_b3_e1",
+                  "exerciseId": "plank",
+                  "exerciseName": "Plank",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "time", "value": 60}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "time", "value": 60}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "time", "value": 60}}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w1d4",
+          "dayNumber": 4,
+          "title": "Day 4 — Lower / Max Deadlift",
+          "focus": "Hamstrings, Glutes, Back",
+          "warmupId": "leg_hinge",
+          "mobilityId": "hip_flexor",
+          "blocks": [
+            {
+              "id": "w1d4_b1",
+              "type": "max_lift",
+              "label": "Deadlift Max Testing",
+              "exercises": [
+                {
+                  "id": "w1d4_b1_e1",
+                  "exerciseId": "deadlift",
+                  "exerciseName": "Deadlift",
+                  "onerm": "deadlift",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.50, "onermKey": "deadlift"}, "isWarmup": true},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 3}, "load": {"type": "percentage_1rm", "percentage": 0.65, "onermKey": "deadlift"}, "isWarmup": true},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 2}, "load": {"type": "percentage_1rm", "percentage": 0.75, "onermKey": "deadlift"}, "isWarmup": true},
+                    {"id": "s4", "setNumber": 4, "reps": {"type": "fixed", "value": 1}, "load": {"type": "percentage_1rm", "percentage": 0.85, "onermKey": "deadlift"}, "isWarmup": true},
+                    {"id": "s5", "setNumber": 5, "reps": {"type": "fixed", "value": 1}, "load": {"type": "percentage_1rm", "percentage": 0.90, "onermKey": "deadlift"}, "isWarmup": false},
+                    {"id": "s6", "setNumber": 6, "reps": {"type": "fixed", "value": 1}, "load": {"type": "percentage_1rm", "percentage": 0.95, "onermKey": "deadlift"}, "isWarmup": false},
+                    {"id": "s7", "setNumber": 7, "reps": {"type": "fixed", "value": 1}, "load": {"type": "percentage_1rm", "percentage": 1.00, "onermKey": "deadlift"}, "isWarmup": false}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w1d4_b2",
+              "type": "superset",
+              "label": "Superset A — Romanian Deadlift / Lying Leg Curl",
+              "exercises": [
+                {
+                  "id": "w1d4_b2_e1",
+                  "exerciseId": "romanian_deadlift",
+                  "exerciseName": "Romanian Deadlift",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 10}, "load": {"type": "rpe", "rpe": 7.0}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 10}, "load": {"type": "rpe", "rpe": 7.0}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 10}, "load": {"type": "rpe", "rpe": 7.0}}
+                  ]
+                },
+                {
+                  "id": "w1d4_b2_e2",
+                  "exerciseId": "lying_leg_curl",
+                  "exerciseName": "Lying Leg Curl",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 12}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w1d4_b3",
+              "type": "single",
+              "label": "Glutes — Hip Thrust",
+              "exercises": [
+                {
+                  "id": "w1d4_b3_e1",
+                  "exerciseId": "hip_thrust",
+                  "exerciseName": "Hip Thrust",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 15}, "load": {"type": "rpe", "rpe": 7.0}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 15}, "load": {"type": "rpe", "rpe": 7.0}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 15}, "load": {"type": "rpe", "rpe": 7.0}}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w1d5",
+          "dayNumber": 5,
+          "title": "Day 5 — Upper Push / Max Incline Bench",
+          "focus": "Upper Chest, Shoulders, Triceps",
+          "warmupId": "push_specific",
+          "mobilityId": "shoulder",
+          "blocks": [
+            {
+              "id": "w1d5_b1",
+              "type": "max_lift",
+              "label": "Incline Bench Press Max Testing",
+              "exercises": [
+                {
+                  "id": "w1d5_b1_e1",
+                  "exerciseId": "incline_barbell_bench_press",
+                  "exerciseName": "Incline Barbell Bench Press",
+                  "onerm": "incline_bench",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 8}, "load": {"type": "percentage_1rm", "percentage": 0.50, "onermKey": "incline_bench"}, "isWarmup": true},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.65, "onermKey": "incline_bench"}, "isWarmup": true},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 3}, "load": {"type": "percentage_1rm", "percentage": 0.75, "onermKey": "incline_bench"}, "isWarmup": true},
+                    {"id": "s4", "setNumber": 4, "reps": {"type": "fixed", "value": 1}, "load": {"type": "percentage_1rm", "percentage": 0.90, "onermKey": "incline_bench"}, "isWarmup": false},
+                    {"id": "s5", "setNumber": 5, "reps": {"type": "fixed", "value": 1}, "load": {"type": "percentage_1rm", "percentage": 0.95, "onermKey": "incline_bench"}, "isWarmup": false},
+                    {"id": "s6", "setNumber": 6, "reps": {"type": "fixed", "value": 1}, "load": {"type": "percentage_1rm", "percentage": 1.00, "onermKey": "incline_bench"}, "isWarmup": false}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w1d5_b2",
+              "type": "superset",
+              "label": "Superset A — Dumbbell Shoulder Press / Front Raise",
+              "exercises": [
+                {
+                  "id": "w1d5_b2_e1",
+                  "exerciseId": "dumbbell_shoulder_press",
+                  "exerciseName": "Dumbbell Shoulder Press",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "range", "min": 10, "max": 12}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "range", "min": 10, "max": 12}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "range", "min": 10, "max": 12}}
+                  ]
+                },
+                {
+                  "id": "w1d5_b2_e2",
+                  "exerciseId": "front_raise",
+                  "exerciseName": "Front Raise",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 12}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w1d5_b3",
+              "type": "single",
+              "label": "Triceps — Skull Crushers",
+              "exercises": [
+                {
+                  "id": "w1d5_b3_e1",
+                  "exerciseId": "skull_crushers",
+                  "exerciseName": "Skull Crushers",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 12}}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w1d6",
+          "dayNumber": 6,
+          "title": "Day 6 — Upper Pull / Max Strict Pull-Up",
+          "focus": "Back, Biceps, Rear Delts",
+          "warmupId": "pull_specific",
+          "mobilityId": "shoulder",
+          "blocks": [
+            {
+              "id": "w1d6_b1",
+              "type": "max_lift",
+              "label": "Strict Pull-Up Max Testing",
+              "exercises": [
+                {
+                  "id": "w1d6_b1_e1",
+                  "exerciseId": "pull_up",
+                  "exerciseName": "Strict Pull-Up",
+                  "onerm": "strict_pullups",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "amrap"}, "load": {"type": "bodyweight"}, "notes": "Record max reps bodyweight"},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "amrap"}, "load": {"type": "note", "note": "+5kg"}, "notes": "Add 5kg if possible"},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "amrap"}, "load": {"type": "note", "note": "+10kg"}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w1d6_b2",
+              "type": "superset",
+              "label": "Superset A — Lat Pulldown / Seated Cable Row",
+              "exercises": [
+                {
+                  "id": "w1d6_b2_e1",
+                  "exerciseId": "lat_pulldown",
+                  "exerciseName": "Lat Pulldown",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}, "load": {"type": "rpe", "rpe": 7.0}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 12}, "load": {"type": "rpe", "rpe": 7.0}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 12}, "load": {"type": "rpe", "rpe": 7.0}}
+                  ]
+                },
+                {
+                  "id": "w1d6_b2_e2",
+                  "exerciseId": "seated_cable_row",
+                  "exerciseName": "Seated Cable Row",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 12}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w1d6_b3",
+              "type": "cardio",
+              "label": "LISS Cardio",
+              "cardio": {
+                "modality": "LISS",
+                "durationMinutes": 30,
+                "notes": "Moderate pace — 65% max HR. Treadmill, bike, or rower."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "week_2",
+      "weekNumber": 2,
+      "label": "Week 2 — Hypertrophy Block",
+      "isDeload": false,
+      "days": [
+        {
+          "id": "w2d1",
+          "dayNumber": 1,
+          "title": "Day 1 — Upper Push",
+          "focus": "Chest, Shoulders, Triceps",
+          "warmupId": "push_specific",
+          "mobilityId": "thoracic",
+          "blocks": [
+            {
+              "id": "w2d1_b1",
+              "type": "single",
+              "label": "Bench Press — Descending Pyramid",
+              "exercises": [
+                {
+                  "id": "w2d1_b1_e1",
+                  "exerciseId": "barbell_bench_press",
+                  "exerciseName": "Barbell Bench Press",
+                  "onerm": "bench_press",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.75, "onermKey": "bench_press"}, "rest": 180},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.80, "onermKey": "bench_press"}, "rest": 180},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.85, "onermKey": "bench_press"}, "rest": 180},
+                    {"id": "s4", "setNumber": 4, "reps": {"type": "amrap"}, "load": {"type": "percentage_1rm", "percentage": 0.80, "onermKey": "bench_press"}, "rest": 180},
+                    {"id": "s5", "setNumber": 5, "reps": {"type": "amrap"}, "load": {"type": "percentage_1rm", "percentage": 0.75, "onermKey": "bench_press"}, "rest": 120}
+                  ],
+                  "notes": "Last two sets are AMRAP — push hard."
+                }
+              ]
+            },
+            {
+              "id": "w2d1_b2",
+              "type": "superset",
+              "label": "Superset A — Incline Dumbbell Press / Cable Fly",
+              "exercises": [
+                {
+                  "id": "w2d1_b2_e1",
+                  "exerciseId": "incline_dumbbell_press",
+                  "exerciseName": "Incline Dumbbell Press",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "range", "min": 10, "max": 12}, "load": {"type": "rpe", "rpe": 8.0}, "rest": 60},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "range", "min": 10, "max": 12}, "load": {"type": "rpe", "rpe": 8.0}, "rest": 60},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "range", "min": 10, "max": 12}, "load": {"type": "rpe", "rpe": 8.0}, "rest": 60}
+                  ]
+                },
+                {
+                  "id": "w2d1_b2_e2",
+                  "exerciseId": "cable_fly",
+                  "exerciseName": "Cable Fly",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 15}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w2d1_b3",
+              "type": "giant_set",
+              "label": "Giant Set — Shoulders & Triceps",
+              "exercises": [
+                {
+                  "id": "w2d1_b3_e1",
+                  "exerciseId": "lateral_raise",
+                  "exerciseName": "Lateral Raise",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 15}}
+                  ]
+                },
+                {
+                  "id": "w2d1_b3_e2",
+                  "exerciseId": "front_raise",
+                  "exerciseName": "Front Raise",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 12}}
+                  ]
+                },
+                {
+                  "id": "w2d1_b3_e3",
+                  "exerciseId": "tricep_pushdown",
+                  "exerciseName": "Tricep Pushdown",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 15}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w2d1_b4",
+              "type": "fascialPump",
+              "label": "Chest Pump Finisher",
+              "exercises": [
+                {
+                  "id": "w2d1_b4_e1",
+                  "exerciseId": "push_up",
+                  "exerciseName": "Push-Up",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "amrap"}, "rest": 30},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "amrap"}, "rest": 30},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "amrap"}, "rest": 30}
+                  ],
+                  "notes": "Short rest, high reps. Focus on the pump."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w2d2",
+          "dayNumber": 2,
+          "title": "Day 2 — Upper Pull",
+          "focus": "Back, Biceps, Rear Delts",
+          "warmupId": "pull_specific",
+          "mobilityId": "shoulder",
+          "blocks": [
+            {
+              "id": "w2d2_b1",
+              "type": "single",
+              "label": "Weighted Chin-Up — Descending Pyramid",
+              "exercises": [
+                {
+                  "id": "w2d2_b1_e1",
+                  "exerciseId": "pull_up",
+                  "exerciseName": "Weighted Chin-Up",
+                  "onerm": "chin_up",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.75, "onermKey": "chin_up"}, "rest": 180},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.80, "onermKey": "chin_up"}, "rest": 180},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.85, "onermKey": "chin_up"}, "rest": 180},
+                    {"id": "s4", "setNumber": 4, "reps": {"type": "amrap"}, "load": {"type": "percentage_1rm", "percentage": 0.80, "onermKey": "chin_up"}, "rest": 180},
+                    {"id": "s5", "setNumber": 5, "reps": {"type": "amrap"}, "load": {"type": "percentage_1rm", "percentage": 0.75, "onermKey": "chin_up"}, "rest": 120}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w2d2_b2",
+              "type": "superset",
+              "label": "Superset A — Dumbbell Row / Straight-Arm Pulldown",
+              "exercises": [
+                {
+                  "id": "w2d2_b2_e1",
+                  "exerciseId": "dumbbell_row",
+                  "exerciseName": "Dumbbell Row",
+                  "perSide": true,
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 10}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 10}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 10}}
+                  ]
+                },
+                {
+                  "id": "w2d2_b2_e2",
+                  "exerciseId": "straight_arm_pulldown",
+                  "exerciseName": "Straight-Arm Pulldown",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 15}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w2d2_b3",
+              "type": "superset",
+              "label": "Superset B — Face Pull / Barbell Curl",
+              "exercises": [
+                {
+                  "id": "w2d2_b3_e1",
+                  "exerciseId": "face_pull",
+                  "exerciseName": "Face Pull",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 20}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 20}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 20}}
+                  ]
+                },
+                {
+                  "id": "w2d2_b3_e2",
+                  "exerciseId": "barbell_curl",
+                  "exerciseName": "Barbell Curl",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 10}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 10}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 10}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w2d2_b4",
+              "type": "drop_set",
+              "label": "Drop Set Finisher — Incline Dumbbell Curl",
+              "exercises": [
+                {
+                  "id": "w2d2_b4_e1",
+                  "exerciseId": "incline_dumbbell_curl",
+                  "exerciseName": "Incline Dumbbell Curl",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "amrap"}, "load": {"type": "rpe", "rpe": 9.0}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "amrap"}, "load": {"type": "note", "note": "Drop 20%"}, "rest": 10},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "amrap"}, "load": {"type": "note", "note": "Drop 20%"}, "rest": 10}
+                  ],
+                  "notes": "No rest between drop sets."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w2d3",
+          "dayNumber": 3,
+          "title": "Day 3 — Lower / Squat",
+          "focus": "Quads, Glutes, Core",
+          "warmupId": "leg_squat",
+          "mobilityId": "ankle",
+          "blocks": [
+            {
+              "id": "w2d3_b1",
+              "type": "single",
+              "label": "Back Squat — Descending Pyramid",
+              "exercises": [
+                {
+                  "id": "w2d3_b1_e1",
+                  "exerciseId": "barbell_back_squat",
+                  "exerciseName": "Back Squat",
+                  "onerm": "back_squat",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.75, "onermKey": "back_squat"}, "rest": 180},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.80, "onermKey": "back_squat"}, "rest": 180},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.85, "onermKey": "back_squat"}, "rest": 180},
+                    {"id": "s4", "setNumber": 4, "reps": {"type": "amrap"}, "load": {"type": "percentage_1rm", "percentage": 0.80, "onermKey": "back_squat"}, "rest": 180},
+                    {"id": "s5", "setNumber": 5, "reps": {"type": "amrap"}, "load": {"type": "percentage_1rm", "percentage": 0.75, "onermKey": "back_squat"}, "rest": 120}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w2d3_b2",
+              "type": "superset",
+              "label": "Superset A — Hack Squat / Leg Extension",
+              "exercises": [
+                {
+                  "id": "w2d3_b2_e1",
+                  "exerciseId": "hack_squat",
+                  "exerciseName": "Hack Squat",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 10}, "load": {"type": "rpe", "rpe": 8.0}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 10}, "load": {"type": "rpe", "rpe": 8.0}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 10}, "load": {"type": "rpe", "rpe": 8.0}}
+                  ]
+                },
+                {
+                  "id": "w2d3_b2_e2",
+                  "exerciseId": "leg_extension",
+                  "exerciseName": "Leg Extension",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 15}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w2d3_b3",
+              "type": "single",
+              "label": "Bulgarian Split Squat",
+              "exercises": [
+                {
+                  "id": "w2d3_b3_e1",
+                  "exerciseId": "bulgarian_split_squat",
+                  "exerciseName": "Bulgarian Split Squat",
+                  "perSide": true,
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 10}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 10}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 10}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w2d3_b4",
+              "type": "circuit",
+              "label": "Core Circuit",
+              "exercises": [
+                {
+                  "id": "w2d3_b4_e1",
+                  "exerciseId": "plank",
+                  "exerciseName": "Plank",
+                  "sets": [{"id": "s1", "setNumber": 1, "reps": {"type": "time", "value": 45}}]
+                },
+                {
+                  "id": "w2d3_b4_e2",
+                  "exerciseId": "hanging_leg_raise",
+                  "exerciseName": "Hanging Leg Raise",
+                  "sets": [{"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}}]
+                },
+                {
+                  "id": "w2d3_b4_e3",
+                  "exerciseId": "ab_wheel_rollout",
+                  "exerciseName": "Ab Wheel Rollout",
+                  "sets": [{"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 10}}]
+                }
+              ],
+              "notes": "3 rounds. Rest 60s between rounds."
+            }
+          ]
+        },
+        {
+          "id": "w2d4",
+          "dayNumber": 4,
+          "title": "Day 4 — Lower / Hinge",
+          "focus": "Hamstrings, Glutes, Back",
+          "warmupId": "leg_hinge",
+          "mobilityId": "hip_flexor",
+          "blocks": [
+            {
+              "id": "w2d4_b1",
+              "type": "single",
+              "label": "Deadlift — Descending Pyramid",
+              "exercises": [
+                {
+                  "id": "w2d4_b1_e1",
+                  "exerciseId": "deadlift",
+                  "exerciseName": "Deadlift",
+                  "onerm": "deadlift",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.75, "onermKey": "deadlift"}, "rest": 180},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.80, "onermKey": "deadlift"}, "rest": 180},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.85, "onermKey": "deadlift"}, "rest": 180},
+                    {"id": "s4", "setNumber": 4, "reps": {"type": "amrap"}, "load": {"type": "percentage_1rm", "percentage": 0.80, "onermKey": "deadlift"}, "rest": 180},
+                    {"id": "s5", "setNumber": 5, "reps": {"type": "amrap"}, "load": {"type": "percentage_1rm", "percentage": 0.75, "onermKey": "deadlift"}, "rest": 120}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w2d4_b2",
+              "type": "superset",
+              "label": "Superset A — Romanian Deadlift / Seated Leg Curl",
+              "exercises": [
+                {
+                  "id": "w2d4_b2_e1",
+                  "exerciseId": "romanian_deadlift",
+                  "exerciseName": "Romanian Deadlift",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 10}, "load": {"type": "rpe", "rpe": 7.5}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 10}, "load": {"type": "rpe", "rpe": 7.5}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 10}, "load": {"type": "rpe", "rpe": 7.5}}
+                  ]
+                },
+                {
+                  "id": "w2d4_b2_e2",
+                  "exerciseId": "seated_leg_curl",
+                  "exerciseName": "Seated Leg Curl",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 12}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w2d4_b3",
+              "type": "superset",
+              "label": "Superset B — Hip Thrust / Lunges",
+              "exercises": [
+                {
+                  "id": "w2d4_b3_e1",
+                  "exerciseId": "hip_thrust",
+                  "exerciseName": "Hip Thrust",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 12}}
+                  ]
+                },
+                {
+                  "id": "w2d4_b3_e2",
+                  "exerciseId": "lunges",
+                  "exerciseName": "Lunges",
+                  "perSide": true,
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 12}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w2d4_b4",
+              "type": "superset",
+              "label": "Calves — Standing / Seated",
+              "exercises": [
+                {
+                  "id": "w2d4_b4_e1",
+                  "exerciseId": "standing_calf_raise",
+                  "exerciseName": "Standing Calf Raise",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 20}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 20}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 20}}
+                  ]
+                },
+                {
+                  "id": "w2d4_b4_e2",
+                  "exerciseId": "seated_calf_raise",
+                  "exerciseName": "Seated Calf Raise",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 20}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 20}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 20}}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w2d5",
+          "dayNumber": 5,
+          "title": "Day 5 — Upper Push",
+          "focus": "Upper Chest, Shoulders",
+          "warmupId": "push_specific",
+          "mobilityId": "thoracic",
+          "blocks": [
+            {
+              "id": "w2d5_b1",
+              "type": "single",
+              "label": "Incline Bench Press — Descending Pyramid",
+              "exercises": [
+                {
+                  "id": "w2d5_b1_e1",
+                  "exerciseId": "incline_barbell_bench_press",
+                  "exerciseName": "Incline Barbell Bench Press",
+                  "onerm": "incline_bench",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.75, "onermKey": "incline_bench"}, "rest": 180},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.80, "onermKey": "incline_bench"}, "rest": 180},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.85, "onermKey": "incline_bench"}, "rest": 180},
+                    {"id": "s4", "setNumber": 4, "reps": {"type": "amrap"}, "load": {"type": "percentage_1rm", "percentage": 0.80, "onermKey": "incline_bench"}, "rest": 180},
+                    {"id": "s5", "setNumber": 5, "reps": {"type": "amrap"}, "load": {"type": "percentage_1rm", "percentage": 0.75, "onermKey": "incline_bench"}, "rest": 120}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w2d5_b2",
+              "type": "single",
+              "label": "Overhead Press — Descending Pyramid",
+              "exercises": [
+                {
+                  "id": "w2d5_b2_e1",
+                  "exerciseId": "overhead_press",
+                  "exerciseName": "Overhead Press",
+                  "onerm": "overhead_press",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.70, "onermKey": "overhead_press"}, "rest": 150},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.75, "onermKey": "overhead_press"}, "rest": 150},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.80, "onermKey": "overhead_press"}, "rest": 150},
+                    {"id": "s4", "setNumber": 4, "reps": {"type": "amrap"}, "load": {"type": "percentage_1rm", "percentage": 0.75, "onermKey": "overhead_press"}, "rest": 120}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w2d5_b3",
+              "type": "giant_set",
+              "label": "Shoulder Isolation Giant Set",
+              "exercises": [
+                {
+                  "id": "w2d5_b3_e1",
+                  "exerciseId": "lateral_raise",
+                  "exerciseName": "Lateral Raise",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 15}}
+                  ]
+                },
+                {
+                  "id": "w2d5_b3_e2",
+                  "exerciseId": "face_pull",
+                  "exerciseName": "Face Pull",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 15}}
+                  ]
+                },
+                {
+                  "id": "w2d5_b3_e3",
+                  "exerciseId": "overhead_tricep_extension",
+                  "exerciseName": "Overhead Tricep Extension",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 12}}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w2d6",
+          "dayNumber": 6,
+          "title": "Day 6 — Cardio & Core",
+          "focus": "Conditioning, Core",
+          "warmupId": "upper_general",
+          "blocks": [
+            {
+              "id": "w2d6_b1",
+              "type": "cardio",
+              "label": "HIIT — Bike or Rower",
+              "cardio": {
+                "modality": "HIIT",
+                "durationMinutes": 20,
+                "intervals": [
+                  {"id": "i1", "workSeconds": 40, "restSeconds": 20, "rounds": 10}
+                ],
+                "notes": "All-out effort on work intervals. Easy spin on rest."
+              }
+            },
+            {
+              "id": "w2d6_b2",
+              "type": "circuit",
+              "label": "Core Circuit",
+              "exercises": [
+                {
+                  "id": "w2d6_b2_e1",
+                  "exerciseId": "cable_crunch",
+                  "exerciseName": "Cable Crunch",
+                  "sets": [{"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 15}}]
+                },
+                {
+                  "id": "w2d6_b2_e2",
+                  "exerciseId": "hanging_leg_raise",
+                  "exerciseName": "Hanging Leg Raise",
+                  "sets": [{"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}}]
+                },
+                {
+                  "id": "w2d6_b2_e3",
+                  "exerciseId": "decline_crunch",
+                  "exerciseName": "Decline Crunch",
+                  "sets": [{"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 15}}]
+                },
+                {
+                  "id": "w2d6_b2_e4",
+                  "exerciseId": "plank",
+                  "exerciseName": "Plank",
+                  "sets": [{"id": "s1", "setNumber": 1, "reps": {"type": "time", "value": 45}}]
+                }
+              ],
+              "notes": "4 rounds. 60s rest between rounds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "week_3",
+      "weekNumber": 3,
+      "label": "Week 3 — Intensification",
+      "isDeload": false,
+      "days": [
+        {
+          "id": "w3d1",
+          "dayNumber": 1,
+          "title": "Day 1 — Upper Push",
+          "focus": "Chest, Shoulders, Triceps",
+          "warmupId": "push_specific",
+          "mobilityId": "thoracic",
+          "blocks": [
+            {
+              "id": "w3d1_b1",
+              "type": "single",
+              "label": "Bench Press — Higher Intensity",
+              "exercises": [
+                {
+                  "id": "w3d1_b1_e1",
+                  "exerciseId": "barbell_bench_press",
+                  "exerciseName": "Barbell Bench Press",
+                  "onerm": "bench_press",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 4}, "load": {"type": "percentage_1rm", "percentage": 0.80, "onermKey": "bench_press"}, "rest": 180},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 4}, "load": {"type": "percentage_1rm", "percentage": 0.85, "onermKey": "bench_press"}, "rest": 180},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 3}, "load": {"type": "percentage_1rm", "percentage": 0.90, "onermKey": "bench_press"}, "rest": 240},
+                    {"id": "s4", "setNumber": 4, "reps": {"type": "amrap"}, "load": {"type": "percentage_1rm", "percentage": 0.85, "onermKey": "bench_press"}, "rest": 180},
+                    {"id": "s5", "setNumber": 5, "reps": {"type": "amrap"}, "load": {"type": "percentage_1rm", "percentage": 0.80, "onermKey": "bench_press"}, "rest": 120}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w3d1_b2",
+              "type": "superset",
+              "label": "Superset A — Dumbbell Fly / Incline Dumbbell Press",
+              "exercises": [
+                {
+                  "id": "w3d1_b2_e1",
+                  "exerciseId": "dumbbell_fly",
+                  "exerciseName": "Dumbbell Fly",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 12}}
+                  ]
+                },
+                {
+                  "id": "w3d1_b2_e2",
+                  "exerciseId": "incline_dumbbell_press",
+                  "exerciseName": "Incline Dumbbell Press",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "range", "min": 10, "max": 12}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "range", "min": 10, "max": 12}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "range", "min": 10, "max": 12}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w3d1_b3",
+              "type": "drop_set",
+              "label": "Drop Set Finisher — Tricep Pushdown",
+              "exercises": [
+                {
+                  "id": "w3d1_b3_e1",
+                  "exerciseId": "tricep_pushdown",
+                  "exerciseName": "Tricep Pushdown",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "amrap"}, "load": {"type": "rpe", "rpe": 9.0}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "amrap"}, "load": {"type": "note", "note": "Drop 20%"}, "rest": 10},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "amrap"}, "load": {"type": "note", "note": "Drop 20%"}, "rest": 10}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w3d2",
+          "dayNumber": 2,
+          "title": "Day 2 — Upper Pull",
+          "focus": "Back, Biceps",
+          "warmupId": "pull_specific",
+          "mobilityId": "shoulder",
+          "blocks": [
+            {
+              "id": "w3d2_b1",
+              "type": "single",
+              "label": "Weighted Chin-Up — Higher Intensity",
+              "exercises": [
+                {
+                  "id": "w3d2_b1_e1",
+                  "exerciseId": "pull_up",
+                  "exerciseName": "Weighted Chin-Up",
+                  "onerm": "chin_up",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 4}, "load": {"type": "percentage_1rm", "percentage": 0.80, "onermKey": "chin_up"}, "rest": 180},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 4}, "load": {"type": "percentage_1rm", "percentage": 0.85, "onermKey": "chin_up"}, "rest": 180},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 3}, "load": {"type": "percentage_1rm", "percentage": 0.90, "onermKey": "chin_up"}, "rest": 240},
+                    {"id": "s4", "setNumber": 4, "reps": {"type": "amrap"}, "load": {"type": "percentage_1rm", "percentage": 0.85, "onermKey": "chin_up"}, "rest": 180}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w3d2_b2",
+              "type": "giant_set",
+              "label": "Giant Set — Back Volume",
+              "exercises": [
+                {
+                  "id": "w3d2_b2_e1",
+                  "exerciseId": "lat_pulldown",
+                  "exerciseName": "Lat Pulldown",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 12}}
+                  ]
+                },
+                {
+                  "id": "w3d2_b2_e2",
+                  "exerciseId": "seated_cable_row",
+                  "exerciseName": "Seated Cable Row",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 12}}
+                  ]
+                },
+                {
+                  "id": "w3d2_b2_e3",
+                  "exerciseId": "straight_arm_pulldown",
+                  "exerciseName": "Straight-Arm Pulldown",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 15}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w3d2_b3",
+              "type": "fascialPump",
+              "label": "Bicep Pump Finisher",
+              "exercises": [
+                {
+                  "id": "w3d2_b3_e1",
+                  "exerciseId": "cable_curl",
+                  "exerciseName": "Cable Curl",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "amrap"}, "rest": 30},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "amrap"}, "rest": 30},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "amrap"}, "rest": 30},
+                    {"id": "s4", "setNumber": 4, "reps": {"type": "amrap"}, "rest": 30}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w3d3",
+          "dayNumber": 3,
+          "title": "Day 3 — Lower / Squat",
+          "focus": "Quads, Glutes",
+          "warmupId": "leg_squat",
+          "mobilityId": "ankle",
+          "blocks": [
+            {
+              "id": "w3d3_b1",
+              "type": "single",
+              "label": "Front Squat — Percentage Work",
+              "exercises": [
+                {
+                  "id": "w3d3_b1_e1",
+                  "exerciseId": "barbell_back_squat",
+                  "exerciseName": "Front Squat",
+                  "onerm": "front_squat",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 4}, "load": {"type": "percentage_1rm", "percentage": 0.80, "onermKey": "front_squat"}, "rest": 180},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 4}, "load": {"type": "percentage_1rm", "percentage": 0.85, "onermKey": "front_squat"}, "rest": 180},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 3}, "load": {"type": "percentage_1rm", "percentage": 0.90, "onermKey": "front_squat"}, "rest": 240},
+                    {"id": "s4", "setNumber": 4, "reps": {"type": "amrap"}, "load": {"type": "percentage_1rm", "percentage": 0.85, "onermKey": "front_squat"}, "rest": 180}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w3d3_b2",
+              "type": "superset",
+              "label": "Superset — Goblet Squat / Leg Press",
+              "exercises": [
+                {
+                  "id": "w3d3_b2_e1",
+                  "exerciseId": "goblet_squat",
+                  "exerciseName": "Goblet Squat",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 15}}
+                  ]
+                },
+                {
+                  "id": "w3d3_b2_e2",
+                  "exerciseId": "leg_press",
+                  "exerciseName": "Leg Press",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 12}}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w3d4",
+          "dayNumber": 4,
+          "title": "Day 4 — Lower / Hinge",
+          "focus": "Hamstrings, Glutes",
+          "warmupId": "leg_hinge",
+          "mobilityId": "hip_flexor",
+          "blocks": [
+            {
+              "id": "w3d4_b1",
+              "type": "single",
+              "label": "Deadlift — Higher Intensity",
+              "exercises": [
+                {
+                  "id": "w3d4_b1_e1",
+                  "exerciseId": "deadlift",
+                  "exerciseName": "Deadlift",
+                  "onerm": "deadlift",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 4}, "load": {"type": "percentage_1rm", "percentage": 0.80, "onermKey": "deadlift"}, "rest": 180},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 4}, "load": {"type": "percentage_1rm", "percentage": 0.85, "onermKey": "deadlift"}, "rest": 180},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 3}, "load": {"type": "percentage_1rm", "percentage": 0.90, "onermKey": "deadlift"}, "rest": 240},
+                    {"id": "s4", "setNumber": 4, "reps": {"type": "amrap"}, "load": {"type": "percentage_1rm", "percentage": 0.85, "onermKey": "deadlift"}, "rest": 180}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w3d4_b2",
+              "type": "superset",
+              "label": "Superset — Nordic Curl / Seated Leg Curl",
+              "exercises": [
+                {
+                  "id": "w3d4_b2_e1",
+                  "exerciseId": "nordic_curl",
+                  "exerciseName": "Nordic Curl",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "amrap"}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "amrap"}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "amrap"}}
+                  ]
+                },
+                {
+                  "id": "w3d4_b2_e2",
+                  "exerciseId": "seated_leg_curl",
+                  "exerciseName": "Seated Leg Curl",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 15}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 15}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w3d4_b3",
+              "type": "cardio",
+              "label": "LISS Cardio",
+              "cardio": {
+                "modality": "LISS",
+                "durationMinutes": 30,
+                "notes": "65% max HR. Incline walk recommended."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w3d5",
+          "dayNumber": 5,
+          "title": "Day 5 — Upper Push",
+          "focus": "Shoulders, Chest, Triceps",
+          "warmupId": "push_specific",
+          "mobilityId": "thoracic",
+          "blocks": [
+            {
+              "id": "w3d5_b1",
+              "type": "single",
+              "label": "Overhead Press — Higher Intensity",
+              "exercises": [
+                {
+                  "id": "w3d5_b1_e1",
+                  "exerciseId": "overhead_press",
+                  "exerciseName": "Overhead Press",
+                  "onerm": "overhead_press",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 4}, "load": {"type": "percentage_1rm", "percentage": 0.80, "onermKey": "overhead_press"}, "rest": 180},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 4}, "load": {"type": "percentage_1rm", "percentage": 0.85, "onermKey": "overhead_press"}, "rest": 180},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "amrap"}, "load": {"type": "percentage_1rm", "percentage": 0.80, "onermKey": "overhead_press"}, "rest": 180}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w3d5_b2",
+              "type": "superset",
+              "label": "Superset — Arnold Press / Lateral Raise",
+              "exercises": [
+                {
+                  "id": "w3d5_b2_e1",
+                  "exerciseId": "arnold_press",
+                  "exerciseName": "Arnold Press",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 10}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 10}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 10}}
+                  ]
+                },
+                {
+                  "id": "w3d5_b2_e2",
+                  "exerciseId": "lateral_raise",
+                  "exerciseName": "Lateral Raise",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 20}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 20}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 20}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w3d5_b3",
+              "type": "giant_set",
+              "label": "Tricep Giant Set",
+              "exercises": [
+                {
+                  "id": "w3d5_b3_e1",
+                  "exerciseId": "close_grip_bench_press",
+                  "exerciseName": "Close-Grip Bench Press",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 10}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 10}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 10}}
+                  ]
+                },
+                {
+                  "id": "w3d5_b3_e2",
+                  "exerciseId": "skull_crushers",
+                  "exerciseName": "Skull Crushers",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 12}}
+                  ]
+                },
+                {
+                  "id": "w3d5_b3_e3",
+                  "exerciseId": "tricep_pushdown",
+                  "exerciseName": "Tricep Pushdown",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 20}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 20}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 20}}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w3d6",
+          "dayNumber": 6,
+          "title": "Day 6 — Upper Pull / Max Strict Pull-Up",
+          "focus": "Back, Biceps, Conditioning",
+          "warmupId": "pull_specific",
+          "mobilityId": "shoulder",
+          "blocks": [
+            {
+              "id": "w3d6_b1",
+              "type": "single",
+              "label": "Back Squat — Percentage Work",
+              "exercises": [
+                {
+                  "id": "w3d6_b1_e1",
+                  "exerciseId": "deadlift",
+                  "exerciseName": "Strict Pull-Up",
+                  "onerm": "strict_pullups",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "amrap"}, "load": {"type": "bodyweight"}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "amrap"}, "load": {"type": "bodyweight"}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "amrap"}, "load": {"type": "bodyweight"}}
+                  ],
+                  "notes": "Rest until fully recovered between sets."
+                }
+              ]
+            },
+            {
+              "id": "w3d6_b2",
+              "type": "superset",
+              "label": "Superset — T-Bar Row / Incline Dumbbell Curl",
+              "exercises": [
+                {
+                  "id": "w3d6_b2_e1",
+                  "exerciseId": "t_bar_row",
+                  "exerciseName": "T-Bar Row",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 10}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 10}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 10}}
+                  ]
+                },
+                {
+                  "id": "w3d6_b2_e2",
+                  "exerciseId": "incline_dumbbell_curl",
+                  "exerciseName": "Incline Dumbbell Curl",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 12}},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 12}}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w3d6_b3",
+              "type": "cardio",
+              "label": "LISS Cardio",
+              "cardio": {
+                "modality": "LISS",
+                "durationMinutes": 35,
+                "notes": "End the week with 35 min low intensity. Walking or easy bike."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "week_4",
+      "weekNumber": 4,
+      "label": "Week 4 — Deload",
+      "isDeload": true,
+      "days": [
+        {
+          "id": "w4d1",
+          "dayNumber": 1,
+          "title": "Day 1 — Deload Upper Push",
+          "focus": "Chest, Shoulders, Triceps",
+          "warmupId": "push_specific",
+          "mobilityId": "thoracic",
+          "blocks": [
+            {
+              "id": "w4d1_b1",
+              "type": "single",
+              "label": "Bench Press — Deload",
+              "exercises": [
+                {
+                  "id": "w4d1_b1_e1",
+                  "exerciseId": "barbell_bench_press",
+                  "exerciseName": "Barbell Bench Press",
+                  "onerm": "bench_press",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.60, "onermKey": "bench_press"}, "rest": 120},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.65, "onermKey": "bench_press"}, "rest": 120},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.65, "onermKey": "bench_press"}, "rest": 120}
+                  ],
+                  "notes": "Submaximal. Move well, don't push hard."
+                }
+              ]
+            },
+            {
+              "id": "w4d1_b2",
+              "type": "directive",
+              "label": "Deload Note",
+              "directive": "This is a planned recovery week. Keep all weights at 60-65% of 1RM. Focus on technique and tissue quality. No AMRAP sets this week."
+            }
+          ]
+        },
+        {
+          "id": "w4d2",
+          "dayNumber": 2,
+          "title": "Day 2 — Deload Upper Pull",
+          "focus": "Back, Biceps",
+          "warmupId": "pull_specific",
+          "mobilityId": "shoulder",
+          "blocks": [
+            {
+              "id": "w4d2_b1",
+              "type": "single",
+              "label": "Chin-Up — Deload",
+              "exercises": [
+                {
+                  "id": "w4d2_b1_e1",
+                  "exerciseId": "pull_up",
+                  "exerciseName": "Chin-Up (Bodyweight)",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 5}, "load": {"type": "bodyweight"}, "rest": 90},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 5}, "load": {"type": "bodyweight"}, "rest": 90},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 5}, "load": {"type": "bodyweight"}, "rest": 90}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w4d2_b2",
+              "type": "superset",
+              "label": "Light Volume",
+              "exercises": [
+                {
+                  "id": "w4d2_b2_e1",
+                  "exerciseId": "lat_pulldown",
+                  "exerciseName": "Lat Pulldown",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 10}, "load": {"type": "note", "note": "Light"}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 10}, "load": {"type": "note", "note": "Light"}}
+                  ]
+                },
+                {
+                  "id": "w4d2_b2_e2",
+                  "exerciseId": "face_pull",
+                  "exerciseName": "Face Pull",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 15}, "load": {"type": "note", "note": "Light"}},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 15}, "load": {"type": "note", "note": "Light"}}
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w4d3",
+          "dayNumber": 3,
+          "title": "Day 3 — Deload Lower",
+          "focus": "Quads, Hamstrings",
+          "warmupId": "leg_squat",
+          "mobilityId": "hip_flexor",
+          "blocks": [
+            {
+              "id": "w4d3_b1",
+              "type": "single",
+              "label": "Back Squat — Deload",
+              "exercises": [
+                {
+                  "id": "w4d3_b1_e1",
+                  "exerciseId": "barbell_back_squat",
+                  "exerciseName": "Back Squat",
+                  "onerm": "back_squat",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.60, "onermKey": "back_squat"}, "rest": 120},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.65, "onermKey": "back_squat"}, "rest": 120},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.65, "onermKey": "back_squat"}, "rest": 120}
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "w4d3_b2",
+              "type": "cardio",
+              "label": "Light Cardio",
+              "cardio": {
+                "modality": "LISS",
+                "durationMinutes": 20,
+                "notes": "Easy pace. Active recovery."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w4d4",
+          "dayNumber": 4,
+          "title": "Day 4 — Deload Lower / Hinge",
+          "focus": "Hamstrings, Glutes",
+          "warmupId": "leg_hinge",
+          "mobilityId": "hip_flexor",
+          "blocks": [
+            {
+              "id": "w4d4_b1",
+              "type": "single",
+              "label": "Deadlift — Deload",
+              "exercises": [
+                {
+                  "id": "w4d4_b1_e1",
+                  "exerciseId": "deadlift",
+                  "exerciseName": "Deadlift",
+                  "onerm": "deadlift",
+                  "sets": [
+                    {"id": "s1", "setNumber": 1, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.60, "onermKey": "deadlift"}, "rest": 120},
+                    {"id": "s2", "setNumber": 2, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.65, "onermKey": "deadlift"}, "rest": 120},
+                    {"id": "s3", "setNumber": 3, "reps": {"type": "fixed", "value": 5}, "load": {"type": "percentage_1rm", "percentage": 0.65, "onermKey": "deadlift"}, "rest": 120}
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
